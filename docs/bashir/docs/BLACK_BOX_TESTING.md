@@ -55,20 +55,18 @@ I use whole-dollar neighbors for the initial savings display cases because the p
 3. My test cases
 For each future case, I will confirm the application is running, load the case fixture through an approved test-data method, reset prior state, and reload the page. BB-01 instead used the existing visible dataset documented below. I will attach actual evidence and will not describe planned setup as completed work.
 BB-01 — Positive balance
-- Technique: Equivalence partitioning.
-- Test data: One income transaction of $150.00 and two
-  expense transactions of $7.50 and $12.50.
-- Steps: I opened CoinQuest and compared its transaction
-  list with the dashboard totals and financial analytics.
-- Expected result: Income $150.00; expenses $20.00;
-  net balance $130.00; savings rate 87%; one income
-  transaction and two expense transactions.
-- Actual result: I observed all the expected values
-  in the browser.
-- Status: Pass.
-- Evidence: Dashboard screenshot image(20261128-005554).png and transaction-list screenshot image(20261128-005624).png supplied in the conversation; repository evidence copies pending.
-- Environment: Local application at localhost:5173.
-  Running commit and browser version still need recording.
+
+- **Technique:** Equivalence partitioning.
+- **Test data:** One income transaction of $150.00 and two expense transactions of $7.50 and $12.50.
+- **Steps:** I opened CoinQuest and compared the transaction list with the dashboard totals and financial analytics.
+- **Expected result:** Income $150.00; expenses $20.00; net balance $130.00; savings rate 87%; one income transaction and two expense transactions.
+- **Actual result:** I observed all the expected values in the browser.
+- **Status:** Pass.
+- **Environment:** Windows 11 Version 26H2 (Build 26300.10075); http://localhost:5173/ served from CoinQuest-kyle-review/frontend.- **Source commit:** 6582a3bc0e90a158b6428b7af431c150f9706012.
+- **Local changes:** Git showed regenerated test and coverage reports only.
+- **Browser:** Google Chrome; exact version still needs recording.
+- **Evidence:** Dashboard screenshot image(20261128-005554).png and transaction-list screenshot image(20261128-005624).png. Copies still need to be added to the repository.
+- **Limitation:** This result verifies the displayed positive-balance dataset. It does not verify the remaining cases, boundary values, or live quest corrections.
 BB-02 — Equal income and expenses
 - Technique: Equivalence partitioning.
 - Test data: Income 500; expense 500.
