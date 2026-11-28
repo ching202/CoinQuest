@@ -5,7 +5,6 @@
 My assigned sections are test planning, black-box testing, and defect
 documentation for Kyle's existing CoinQuest application.
 
-## My files
 
 ## My files
 
@@ -18,6 +17,7 @@ documentation for Kyle's existing CoinQuest application.
    [runner](evidence/verify_source.cjs).
 6. [My browser execution summary](docs/BROWSER_EXECUTION_UPDATE.md)
 7. [Browser fixture setup](browser-harness/README.md)
+8. [Partner contribution summary](docs/CONTRIBUTIONS.md)
 
 ## My completed work
 
