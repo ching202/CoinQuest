@@ -1,73 +1,105 @@
-# My AI Transparency and Review Checklist
+My AI Transparency and Review Checklist
+Author: Bashir Abdulkadir
 
-AI helped draft my test plan, black-box design, and defect reports. It also executed limited source diagnostics using simulated database responses. I have not yet personally verified the browser results, and I will not describe the source diagnostics as my own manual browser testing.
+Project: CoinQuest — AD361 final project
 
-## Complete user prompts that led to this assistance
+Updated: November 28, 2026
+What AI helped me do
+AI helped draft and organize my test plan, black-box cases, defect reports, and progress updates. It also inspected the original source, executed limited simulated source diagnostics, and prepared the read-only browser fixture setup.
 
-### Initial planning request
+I personally ran the local automated commands, supplied their terminal output, selected browser scenarios, and supplied screenshots of the actual rendered application. Six distinct browser cases are recorded as passed: BB-01, BB-02, BB-03, BB-09, BB-10, and BB-11. Twelve planned cases remain blocked.
 
-> Start Final Project
-> Topics
-> My sections are these.
-> Test planning
-> Black-box testing
-> Defect management or documentation for CoinQuest.
->
-> 1. Test Plan
-> Create a test plan that includes:
->
-> Test objectives
-> Scope
-> Test environment and tools
-> Test approach
-> Risks
-> Entry and exit criteria
-> Test deliverables
-> Static Testing
->
-> 2. Black-Box Testing
-> Apply at least two black-box testing techniques:
->
-> Equivalence partitioning
-> Boundary value analysis
-> Decision table testing
-> State transition testing
->
->
-> 3. Defect Management
-> Create at least two defect reports based on problems discovered during testing.
->
-> Each report must include:
->
-> Defect ID and title
-> Related test or review
-> Environment
-> Steps to reproduce or code location
-> Expected and actual results
-> Severity and priority
-> Status
+The five new browser cases and optional BB-01 replay used a clearly labeled simulated read-only service around Kyle's original App.jsx. I count BB-01 once. This is browser execution with controlled responses, not live Supabase integration or verification of deployed quest corrections.
 
+I distinguish my own command/browser execution from AI-generated code, AI-executed diagnostics, and Kyle's work. AI assistance was substantial; I do not describe it as only spelling or formatting help.
+My actual AI-use history
+The entries below preserve actual requests and their context. Some requests were broad or depended on earlier conversation context. I do not relabel them as three new focused prompts, invent past conversations, or count unused templates as completed AI uses.
+1. Draft my assigned testing sections
+Complete follow-up prompt:
+ok now create all my parts and use human use i my parts.
 
-### Follow-up request
+Context provided: CoinQuest-main.zip, the assignment requirements, my assigned sections (test planning, black-box testing, and defect management), and the earlier test-plan draft.
 
+Activity supported: Organizing the plan, designing cases, and investigating possible defects from the source.
 
-Context supplied: the same archive, the earlier plan, and my assigned sections. Activities supported: first-person documentation, test-case design, and source-based defect investigation. AI created the present documents and diagnostic runner/output. My acceptance/revision/rejection decisions: pending my review.
+Response and use: AI produced first-person draft documents, eighteen black-box cases, and two source-supported defect reports. It also executed diagnostic checks with simulated hooks and database responses after package downloads failed in its workspace.
 
-These are the actual requests, not three invented historical AI interactions. The follow-up is broad, so I will not claim it alone satisfies the assignment's requirement for three focused uses. Kyle and I still need three focused, documented interactions with specific context, response use, and review decisions.
+My review and disposition: I used these documents as drafts, then updated them as my work progressed. I retained the original diagnostic evidence, kept unexecuted cases clearly identified, and later replaced outdated zero-execution statements with the results I actually observed.
 
-## Three proposed focused prompts for my next review sessions — not yet executed
+Verification and limits: The original diagnostic observations are preserved in ../evidence/source_verification.json. They are not my manual browser testing or live database evidence. A broad follow-up prompt alone does not demonstrate three focused uses.
+2. Reconcile my black-box report with actual observations
+Complete prompt:
+can you fix all so i can pass?
 
-1. **Black-box design review:** “CoinQuest has a dashboard and Complete Quest button, with no transaction-entry form. Here are our agreed financial rules and my EP/boundary tables: [paste them]. Identify missing partitions and boundary cases. Do not invent UI features or requirements. Explain every proposed case and keep actual results unfilled.”
-2. **Defect review:** “Here is CoinQuest completeQuest and the SV-02 diagnostic output: [paste both]. Review CQ-D001 for reproducibility and distinguish source evidence, simulated persistence, and real-database claims. Suggest a correction approach that addresses both writes atomically. Do not claim a fix was executed.”
-3. **Result/report review:** “Here are my actual browser execution records, environment, and open defects: [paste records after execution]. Check counts and whether each quality claim has evidence. Flag unsupported claims. Do not turn blocked cases into passes.”
+Context provided: My uploaded black-box report, Pasted text(20261128-010615).txt, with eighteen cases and conflicting progress statements; the earlier dashboard/transaction screenshots were also in the conversation.
 
-For each actual use I will save the complete expanded prompt, context, response or relevant excerpt, how I used it, accepted/revised/rejected items, and what I verified. Placeholders above must be replaced with actual context before use.
+Activity supported: Checking test-result consistency and evidence-based reporting.
 
-## My review checklist
+Response and use: AI corrected the partition example and totals, retained BB-01's observed result, updated obsolete dependency blockers, and kept the other cases unexecuted until evidence existed. Later updates used my separately supplied fixture screenshots to record the five additional runs.
 
-- [ ] I reviewed the plan with Kyle and confirmed rules/schema assumptions.
-- [ ] I understand the EP and boundary tables and can explain my cases.
-- [ ] I ran the browser cases and recorded genuine results, or reported the remaining blockage.
-- [ ] I reviewed the diagnostic limitations and reproduced relevant findings safely.
-- [ ] I documented my actual AI review decisions.
-- [ ] I contributed commits/PRs and prepared my presentation/demo portion.
+My review and disposition: I kept BB-01 counted once, preserved blocked cases, and used case-specific screenshots for the five new passes. I did not replace missing observations with Kyle's component-test results. I copied the revised report and evidence into my branch and pushed the updates.
+
+Verification: The screenshots show the original App's visible financial values and achievement states. The full six-case evidence package was pushed in commit 4e41de6. Expected/actual results and links are in BLACK_BOX_TESTING.md and BROWSER_EXECUTION_UPDATE.md.
+
+Limits: The original BB-01 service type remains unconfirmed. Fixture results do not verify live Supabase, database permissions, concurrency, or persistence. This prompt depended on substantial supplied context; I do not claim its wording alone was a well-specified focused prompt.
+3. Package my original screenshot evidence
+Complete prompt:
+Create a complete folder with files, in everything. Use the screenshots that I shared earlier, like BB01-dashboard.png
+BB01-transactions.png:
+
+Context provided: My two original CoinQuest screenshots, the BB-01 record, source-commit output, browser/OS version screenshot, and the required repository evidence path.
+
+Activity supported: Preserving and linking test evidence.
+
+Response and use: AI copied my original images into a downloadable folder with stable names, updated the report's links, and supplied copy/commit instructions. Later packaging retained the additional case screenshots and browser harness.
+
+My review and disposition: I copied the images into my repository, checked the file listing, and committed/pushed the evidence. I kept the original images rather than generated replacements. I retained the distinction between the original ordinary-page observation and the later fixture replay.
+
+Verification: BB-01 evidence was pushed in 8a5d25d; the six-case package followed in 4e41de6. Image integrity information is in ../evidence/browser/README.md.
+
+Limits: Packaging images is supporting evidence work, not another executed test or a substitute for the assignment's focused testing prompts.
+Browser-fixture assistance
+After discussing the missing browser-data setup, I supplied CoinQuest-kyle-review.zip identifying commit 6582a3bc0e90a158b6428b7af431c150f9706012. AI used it to prepare a separate fixture entry, scenario datasets, a read-only service adapter, and verification code. There was no additional standalone typed prompt accompanying that archive upload, so I do not invent one.
+
+The assistant's initial checks verified fixture/source compatibility, not browser rendering. I then installed the files, ran the fixture verifier and Vite server, selected cases, and supplied actual browser screenshots. Those later observations support the five new browser results.
+
+The fixture adapter supplies data; the original App.jsx computes and renders the financial values and achievement status. The original component is hash-checked by the fixture configuration. No live credentials or database writes are required in this mode.
+
+Reproduction instructions are in ../browser-harness/README.md.
+My independent local command rerun
+I personally ran ESLint, component coverage tests, local SQL tests, and the production build at commit 6582a3bc0e90a158b6428b7af431c150f9706012:
+- ESLint passed.
+- Thirty-seven component tests passed.
+- Eighteen local SQL tests passed.
+- The production build passed.
+My Node v25.2.1 run produced unsupported-engine warnings, and npm reported eleven dependency vulnerabilities. I recorded these limitations rather than changing dependencies silently.
+
+AI helped interpret the output, but the command execution shown in my supplied PowerShell output was mine. Kyle's original generated tests, proposed corrections, and their earlier assistant-executed runs remain attributed separately.
+Team requirement: focused AI-assisted testing
+The project requires at least three focused AI uses with complete prompts, activity, context, response use, and accepted/revised/rejected decisions. This requirement is for our partnered project; I do not claim that my broad requests alone satisfy it.
+
+Kyle's supplied branch contains four actual activities in docs/kyle/AI_TESTING_LOG.md:
+1. Static source review.
+2. White-box design and automated demonstrations.
+3. Evidence-based explanation of the XP failure.
+4. Correction review before deployment.
+That log preserves prompts, context, response use, verification, and Kyle's scoped decisions. REVIEW_DECISIONS.md records his acceptance of the two fixes and decision to leave ST-03/ST-04 open. Those are Kyle's decisions, not decisions I will attribute to myself.
+
+The source log reviewed for this documentation update is at commit 6582a3bc0e90a158b6428b7af431c150f9706012. The team should keep that log and its evidence accessible in the final submission, not merely reference unavailable files from an unmerged branch.
+
+Team AI log on Kyle's branch
+
+Kyle's review decisions
+
+I will confirm the final repository includes or links these team records. Proposed prompt templates from my earlier draft were not executed as written, so they are not presented here as completed interactions.
+My review checklist
+- [x] I ran the local automated commands and supplied their terminal output.
+- [x] I supplied actual screenshots for six distinct browser cases.
+- [x] I kept simulated-service results separate from live integration.
+- [x] I preserved original evidence and contributed commits through PR #9.
+- [x] I updated my reports instead of marking all planned cases passed.
+- [ ] I can explain my partitions, boundary values, and fixture limitations without relying on AI wording.
+- [ ] Kyle and I have completed the final review of requirements and remaining risks.
+- [ ] I have checked that the team's complete focused AI log and review decisions are accessible in the final submission.
+- [ ] I have finished my presentation and demonstration portion with Kyle.
+Checked items are supported by the supplied command history, screenshots, or commits. Unchecked items remain pending rather than being assumed complete.
