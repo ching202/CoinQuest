@@ -1,119 +1,284 @@
 # CoinQuest — My Test Plan
 
-**Author:** Bashir Abdulkadir  
-**Partner:** Kyle Kitching  
-**Version:** 2.0 — first-person project package  
-**Status:** Prepared for team review; browser execution blocked.
+**Author:** Bashir Abdulkadir
+**Partner:** Kyle Kitching
+**Course:** AD361 — Application Testing
+**Version:** 3.0
+**Updated:** November 28, 2026
+**Status:** Six browser cases passed; twelve planned cases remain
+blocked. Live integration verification and final team work are pending.
 
 ## 1. My application and baseline
 
-I am testing CoinQuest, Kyle's existing gamified student-budgeting prototype. It uses React, Vite, CSS, and Supabase/PostgreSQL. The supplied source includes a dashboard that shows profiles, quests, achievements, transactions, savings goals, and financial analytics. Users can click Complete Quest to earn XP.
+I am testing CoinQuest, Kyle's existing gamified student-budgeting
+application. It uses React, Vite, CSS, and Supabase/PostgreSQL.
 
-My baseline is the supplied CoinQuest-main.zip, whose archive identifies commit ae78c7005733e36c0e08c5d921938a7873c3181a. The SHA-256 of frontend/src/App.jsx is ec2f40cf4e5b93c3aef148616888c4b37a9fa22adee3892d92ee164d2f2efd5c. I will record the actual shared-repository commit when I run the browser cases.
+The dashboard displays profiles, transactions, financial analytics,
+quests, achievements, and savings goals. Its quest-completion action
+awards XP.
 
-I will confirm these proposed rules with Kyle: income minus expenses gives net balance; savings rate is rounded to a whole percentage and is zero when income is zero; level increases every 100 XP starting at level 1; an achievement unlocks when XP reaches its threshold; and only genuinely completed quests should be shown as completed. The code currently implements most of these formulas, but implementation alone does not establish requirements. My cases use these as provisional test oracles pending team review.
+My original planning baseline was CoinQuest-main.zip, identifying
+commit ae78c7005733e36c0e08c5d921938a7873c3181a.
+
+My later automated review and browser-fixture baseline is:
+
+6582a3bc0e90a158b6428b7af431c150f9706012
+
+The fixture setup preserves the original App.jsx and supplies synthetic,
+read-only service responses. It is documented in ../browser-harness/.
+
+I use these expected rules in my financial and achievement cases:
+
+- Net balance equals income minus expenses.
+- Savings rate is rounded to a whole percentage.
+- An achievement unlocks when profile XP reaches its threshold.
+
+Other proposed rules and live database behavior still require appropriate
+team review and verification. Code alone does not establish requirements.
 
 ## 2. My test objectives
 
-- I will check that the dashboard shows the correct synthetic data and counts.
-- I will compare financial totals, balances, percentages, XP, and progress against independently calculated expected values.
-- I will test quest completion, level and achievement boundaries, and persistence after reload.
-- I will document real findings clearly and link each defect to its review or test.
-- I will retest agreed corrections and check related behavior for regressions.
-- I will report remaining failures, blocked work, and limitations honestly.
+- Check dashboard values against the supplied transaction records.
+- Compare financial calculations with independently calculated results.
+- Test achievement behavior below, at, and above an XP threshold.
+- Investigate quest-completion and incomplete-record defects.
+- Preserve original failures and record correction/retest evidence.
+- Report executed, failed, blocked, and unverified work accurately.
+
+My broader planned checks also cover savings progress, quest persistence,
+empty data, and failure handling. These are not all completed.
 
 ## 3. My scope
 
-| Included area | What I will check |
-| --- | --- |
-| Dashboard | Loading, displayed data, counts, and empty-data behavior. |
-| Financial analytics | Income, expenses, net balance, savings rate, and transaction summary. |
-| Quests | Available/completed status, successful completion, reward, repeat attempts, and failed writes. |
-| XP and achievements | Level boundaries and locked/unlocked thresholds. |
-| Savings goals | Currency display and progress below, at, and above the target. |
-| Defects | Reproduction, impact, proposed correction, status, and confirmation steps. |
+| Area | Planned coverage | Current position |
+| --- | --- | --- |
+| Financial analytics | Positive, zero, and negative net balances. | BB-01, BB-02, and BB-03 passed. |
+| Achievement thresholds | XP below, at, and above threshold 100. | BB-09, BB-10, and BB-11 passed with simulated service data. |
+| Quest completion | Rewards, completion records, retries, and failures. | Local automated evidence exists; my browser/live confirmation remains pending. |
+| Savings goals | Progress below, at, and above the target. | Planned browser cases remain blocked. |
+| Empty/error responses | Empty records and failed retrieval. | Planned browser cases remain blocked. |
+| Defect management | Original evidence, corrections, status, and retesting. | Two reports updated; live verification pending. |
 
-I will not test nonexistent login, transaction-entry, or goal-entry forms. I will not build a new application, connect real bank accounts, or claim comprehensive security, load, or cross-browser testing. The prototype's first-profile selection and handling of multiple users need clarification from Kyle before I assess user isolation.
+I do not include nonexistent login, transaction-entry, or goal-entry forms.
+I do not claim comprehensive security, load, or cross-browser testing.
+
+The application's multiple-user behavior and database access policies
+require separate assessment.
 
 ## 4. My environment and tools
 
-| Item | My plan |
+| Item | Recorded setup |
 | --- | --- |
-| Local application | I will use the existing frontend and its locked dependencies. Startup commands are npm ci and npm run dev from frontend/. |
-| Browser | I will use Chrome and record its version, my operating system, and the execution commit. These values are pending. |
-| Data | I will use synthetic records in an isolated Supabase test environment or explicitly labeled mocks. Kyle must confirm schema, access policies, and reset steps. |
-| Configuration | I will configure VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY locally for the test service and verify the destination before quest writes. |
-| Documentation | I will keep Markdown test cases and defect reports in the shared GitHub repository. |
-| Collaboration | I will use branches, commits, pull requests, and Zoom/Slack to coordinate with Kyle. |
-| Diagnostic environment already used by AI | Linux, Node v24.22.3, original pre-JSX application logic executed in a Node VM with simulated hooks and database responses. This is not a browser or real Supabase environment. |
+| Operating system | Windows 11 Version 26H2, Build 26300.10075. |
+| Browser | Google Chrome 158.0.8127.38, 64-bit, as recorded during the testing session. |
+| Terminal | Windows PowerShell 5.1. |
+| Node and npm used for my automated rerun | Node v25.2.1 and npm v11.6.2. |
+| Ordinary local application | Started from CoinQuest-kyle-review/frontend using npm run dev; observed at localhost:5173. |
+| Browser fixture mode | Started using npm exec -- vite --config browser-tests/vite.config.mjs; served at 127.0.0.1:5180. |
+| Fixture data | Synthetic records selected by case ID; page reload resets the selected dataset. |
+| Automated tools | ESLint, Vitest with coverage, local PGlite SQL tests, and Vite build. |
+| Documentation | Markdown reports, screenshots, Git commits, and pull requests. |
+| Shared repository | https://github.com/ching202/CoinQuest |
+| My branch and PR | docs/bashir-testing; PR #9. |
+| Kyle's correction branch and PR | tests/kyle-static-whitebox; PR #10. |
 
-In the assistant workspace, npm ci failed with HTTP 403 while downloading zod-validation-error. An alternative isolated install was also blocked while downloading esbuild. Therefore the dashboard was not rendered or executed in a browser. The simulated source checks are preserved separately in evidence/.
+Node v25.2.1 is outside the project's declared supported versions and
+produced unsupported-engine warnings. My automated checks passed, but
+this limitation remains recorded.
+
+Installation also reported eleven dependency vulnerabilities:
+four moderate and seven high. These need assessment; I have not changed
+dependencies as part of this review.
+
+Earlier dependency-download failures occurred in the assistant workspace.
+They are historical limitations, not evidence that my later local browser
+runs were blocked.
 
 ## 5. My test approach
 
-### My planning and data preparation
+### Test planning and data preparation
 
-I will review the expected behavior with Kyle before assigning final pass/fail results. I will use the same synthetic profile and clearly identified fixtures, reset data between independent cases, and record all setup changes. I will use a safe test service because quest completion updates profile XP and user_quests.
+I designed cases around the existing application's visible behavior.
+I recorded expected results before comparing them with the observed UI.
 
-### My black-box testing
+My original BB-01 observation used the ordinary application's displayed
+dataset. Its data-service type and record IDs remain unconfirmed.
 
-I will use equivalence partitioning and boundary value analysis, with supporting state-transition checks. My partition table groups financial states and quest states. My boundary table covers level thresholds, achievement thresholds, and savings-goal completion. I have prepared 18 cases with data, steps, expected outcomes, actual-result fields, and statuses in BLACK_BOX_TESTING.md. I will observe browser behavior rather than use source calculations as a substitute for execution.
+For five additional cases, I used a clearly labeled simulated read-only
+service around the original App.jsx. I selected each fixture separately,
+allowed the page to reload, and inspected the actual dashboard or
+achievement card.
 
-### My defect management
+No live database writes were required for those fixture cases.
 
-I will give each finding an ID and record its related test/review, environment, steps or code location, expected and actual results, severity, priority, and status. I will preserve the original failure and record correction and retest evidence separately. Source-supported findings will stay clearly labeled until confirmed in the actual integration environment. I will not invent defects or claim a fix that has not been made.
+### Black-box testing
 
-### Static and white-box testing coordination
+I prepared eighteen cases and used two required techniques:
 
-I will coordinate with Kyle so the team reviews at least one source file manually and runs automated static analysis, using the existing npm run lint script. Kyle is proposed to lead automated white-box tests and coverage; the supplied package has no test or coverage script yet. The team needs at least four automated tests covering statements, branches, and applicable loops/collection processing, with results and coverage. I will review his findings and link relevant issues to my reports. This package does not claim that those requirements are complete.
+- Equivalence partitioning for positive, zero, and negative balances.
+- Boundary value analysis for achievement XP 99, 100, and 101 around
+  a threshold of 100.
+
+I executed these six distinct cases:
+
+| Case | Technique | Observed result | Status |
+| --- | --- | --- | --- |
+| BB-01 | Equivalence partitioning | Income 150, expenses 20, net 130, savings rate 87%. | Pass |
+| BB-02 | Equivalence partitioning | Income 500, expenses 500, net 0, savings rate 0%. | Pass |
+| BB-03 | Equivalence partitioning | Income 100, expenses 150, net -50, savings rate -50%. | Pass |
+| BB-09 | Boundary value analysis | XP 99; threshold 100; achievement Locked. | Pass |
+| BB-10 | Boundary value analysis | XP 100; threshold 100; achievement Unlocked. | Pass |
+| BB-11 | Boundary value analysis | XP 101; threshold 100; achievement Unlocked. | Pass |
+
+I also replayed BB-01 in fixture mode. I count it once rather than treating
+the replay as another distinct case.
+
+My totals are eighteen designed, six executed, six passed, zero failed,
+and twelve blocked.
+
+Detailed records are in BLACK_BOX_TESTING.md. Screenshots are in
+../evidence/browser/. The fixture runs demonstrate browser UI behavior
+with simulated data, not live Supabase integration.
+
+### Defect management
+
+I documented CQ-D001 and CQ-D002 with:
+
+- Defect ID and title.
+- Related test or review.
+- Environment and code location.
+- Reproduction procedure.
+- Expected and actual results.
+- Severity and priority.
+- Correction evidence and current status.
+
+Kyle proposed an atomic database completion function for CQ-D001 and
+explicit completion-flag handling for CQ-D002.
+
+I preserved the original failure evidence and reran the local automated
+checks. Both defects are locally corrected and retested, with my
+browser/live confirmation pending. I have not closed them.
+
+### Static and white-box coordination
+
+Kyle leads the static and white-box contribution in PR #10.
+His package contains manual review, static-analysis findings, automated
+component tests, local SQL tests, and coverage evidence.
+
+I reran the following commands at the recorded correction baseline:
+
+- npm run lint — passed.
+- npm run test:coverage — 37 component tests passed.
+- npm run test:database — 18 local SQL tests passed.
+- npm run build — passed.
+
+These results remain separate from my six browser cases. The component
+tests use a simulated service, and the SQL tests use local PGlite.
+Neither establishes live database integration or concurrency behavior.
 
 ### AI assistance and reporting
 
-I will disclose that AI helped draft these documents and run limited source diagnostics. I will review the suggestions and record actual accept/revise/reject decisions. I will coordinate with Kyle to keep at least three focused AI-use records for the overall project. At the end, I will summarize test counts, defects, limitations, and quality for the tested commit.
+AI helped draft and organize documentation, investigate the original
+source, prepare the browser fixture setup, and compare screenshot values
+with expected results.
+
+I ran the local commands and supplied the browser screenshots.
+I will keep actual prompts, response use, and review decisions accurate.
+
+The team must retain at least three focused AI-use records with the
+required context and review details. Kyle reports these in his AI log;
+I still need to confirm the final submission links and attribution.
 
 ## 6. My risks and mitigation
 
-| Risk | What I will do |
+| Risk | My response |
 | --- | --- |
-| Dependencies or database access block execution | I will preserve the error, mark affected cases blocked, and rerun in a working environment. |
-| Test actions change shared XP or quest data | I will use isolated fixtures and reset them between cases. |
-| Expected behavior or schema is unclear | I will confirm it with Kyle and identify provisional expectations. |
-| Quest completion only partly succeeds | I will simulate a failed second write, inspect state, and ask Kyle to reproduce safely against the test service. |
-| Sample data contains incomplete user-quest records | I will check completed=false semantics with Kyle before confirming that finding as an integration defect. |
-| Time-zone or task handoff delays | I will agree on meeting times in Pacific/Eastern time and use small written handoffs and PRs. |
-| Limited scope suggests more confidence than evidence supports | I will separate source diagnostics, mocks, browser results, and real-service results. |
+| Simulated data gives excessive confidence | Identify the service mode and keep live verification separate. |
+| Tests alter shared data | Use read-only fixtures; agree on an isolated environment before write tests. |
+| Incorrect or unclear expected behavior | Record assumptions and confirm relevant rules with Kyle. |
+| Corrected frontend depends on undeployed SQL | Do not treat local passes as deployed quest-completion verification. |
+| Unsupported Node version | Record warnings and use a supported version for subsequent validation. |
+| Dependency vulnerabilities | Preserve the finding for assessment without silently changing the baseline. |
+| Stale or conflicting documents | Keep README, plan, execution report, and defect statuses consistent. |
+| Unexecuted tests are overlooked | Keep twelve cases blocked with their specific reasons and disclose them in the final assessment. |
+
+ST-03, failed-read feedback, and ST-04, zero-target savings handling,
+remain open according to Kyle's review decisions.
 
 ## 7. My entry criteria
 
-- I can access the shared repository and agree on responsibilities with Kyle.
-- The application starts and the browser can load the dashboard.
-- Test configuration, synthetic data, and a safe reset method are available.
-- Kyle and I have reviewed the relevant behavior and expected results.
-- I have recorded versions, commit, and evidence locations.
+For each test, I require:
 
-These criteria are not all met in the assistant workspace; browser execution remains blocked.
+- Access to the intended source baseline.
+- A working application or appropriate test runner.
+- The case's defined dataset or failure condition.
+- Expected results and an identified evidence location.
+- A safe environment appropriate to the operation.
 
-## 8. My exit criteria
+These conditions were sufficient for the six recorded browser cases
+within their stated scope. They are not all satisfied for the twelve
+blocked cases or live quest verification.
 
-- I have reviewed the plan with Kyle.
-- I have executed at least six black-box cases using at least two techniques and recorded actual outcomes.
-- I have documented at least two genuine defects or source findings with the required fields and clear verification limits.
-- Agreed corrections have confirmation/regression evidence; unresolved defects have a documented disposition.
-- I have summarized the tested version, results, open risks, and blocked work.
-- I have contributed commits, a pull request, documentation, testing, presentation, and demonstration.
+## 8. My exit criteria and current status
 
-I will not mark my section finished merely because the documents are written. The blocked execution and retesting still need to be completed or explicitly addressed with the instructor.
+| Criterion | Current status |
+| --- | --- |
+| Test plan includes all required planning categories. | Written; final team review pending. |
+| At least six black-box cases executed across two techniques. | Six executed and passed; simulated-service scope disclosed. |
+| At least two defect reports include the required fields. | Written and updated with local retest evidence. |
+| Corrections and unresolved risks have clear dispositions. | Local correction evidence retained; live verification and open findings disclosed. |
+| Actual AI-use records are complete and linked. | Final cross-check pending. |
+| My repository contributions are recorded. | Commits pushed through PR #9; final contribution summary check pending. |
+| Both partners participate in presentation and demonstration. | Pending shared work. |
+
+I do not claim that the entire project is complete merely because the
+minimum browser-case count is recorded. Remaining risks, blocked cases,
+and shared deliverables must be addressed in the final assessment.
 
 ## 9. My deliverables and schedule
 
-| Session | My work | Estimate |
+### Recorded deliverables
+
+- This test plan.
+- Equivalence partitioning and boundary value design tables.
+- Eighteen specified black-box cases.
+- Six browser execution records and screenshot evidence.
+- Two defect reports with original and local retest evidence.
+- Reproducible browser fixture tooling.
+- AI transparency documentation requiring final review.
+
+### Recorded repository milestones
+
+| Commit | Contribution |
+| --- | --- |
+| 9aff352 | Initial testing documentation. |
+| f6c3f8f | Defect retest results and project progress. |
+| 1782bc1 | BB-01 browser execution record. |
+| 8a5d25d | BB-01 screenshots and environment details. |
+| 4e41de6 | Six browser cases, screenshots, and fixture setup. |
+| 700813e | README browser-testing progress update. |
+
+These commit references record contributions, not completed-hour claims.
+
+### Remaining work schedule
+
+| Session | Planned work | Estimated time |
 | --- | --- | --- |
-| 1 | Review plan/rules with Kyle; confirm setup, schema, and fixtures. | 1 hour |
-| 2 | Prepare/reset data and execute financial and boundary cases. | 2 hours |
-| 3 | Execute quest/failure cases and update defect reports. | 1–2 hours |
-| 4 | Retest agreed fixes, review results, and open my PR. | 1–2 hours |
-| 5 | Help finalize slides, contribution summary, and demonstration. | 1 hour |
+| 1 | Check document consistency, AI records, and contribution summary. | 1 hour |
+| 2 | Agree with Kyle on unresolved findings and pending live verification. | 1 hour |
+| 3 | Prepare slides and divide presentation/demo roles. | 1–2 hours |
+| 4 | Rehearse, verify repository links, and submit the required URL. | 1 hour |
 
-These are estimates, not completed-hour claims. I will confirm the Canvas deadline with Kyle and schedule these sessions before it.
+These are planning estimates. I will confirm the submission deadline and
+presentation arrangements with Kyle and Canvas.
 
-My deliverables are this plan, partition and boundary tables, 18 specified black-box cases, two detailed defect reports, diagnostic evidence, and an AI transparency/review checklist. My final browser evidence, commits/PR links, and personal verification notes will be added after execution.
+## 10. My final quality position
+
+The tested financial and achievement UI behavior matched expectations
+for six recorded cases. Five new cases used a simulated read-only service,
+and the optional BB-01 replay used the same fixture mode.
+
+I cannot conclude that the live application is fully ready from these
+results. The SQL migration dependency, live integration verification,
+twelve blocked cases, open findings, and remaining shared deliverables
+are explicitly retained for the final project assessment.
