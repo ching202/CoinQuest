@@ -1,0 +1,8 @@
+Config logic checks passed with Vite/React plugin factories stubbed: baseline hash, service redirect, entry isolation, panel, local port. This does not verify Vite bundling.
+BB-01: original pre-JSX source loads the scenario through the fixture adapter; source diagnostics only.
+BB-02: original pre-JSX source loads the scenario through the fixture adapter; source diagnostics only.
+BB-03: original pre-JSX source loads the scenario through the fixture adapter; source diagnostics only.
+BB-09: original pre-JSX source loads the scenario through the fixture adapter; source diagnostics only.
+BB-10: original pre-JSX source loads the scenario through the fixture adapter; source diagnostics only.
+BB-11: original pre-JSX source loads the scenario through the fixture adapter; source diagnostics only.
+No React browser rendering, screenshot verification, or Supabase calls were performed. User browser cases remain Not Run.
