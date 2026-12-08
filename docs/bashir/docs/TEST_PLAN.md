@@ -4,7 +4,7 @@
 **Partner:** Kyle Kitching
 **Course:** AD361 — Application Testing
 **Version:** 3.0
-**Updated:** November 28, 2026
+**Original execution update:** November 28, 2026. **Documentation review:** December 8, 2026
 **Status:** Six browser cases passed; twelve planned cases remain
 blocked. Live integration verification and final team work are pending.
 
@@ -24,7 +24,7 @@ My later automated review and browser-fixture baseline is:
 
 6582a3bc0e90a158b6428b7af431c150f9706012
 
-The fixture setup preserves the original App.jsx and supplies synthetic,
+The fixture setup preserves the corrected App.jsx at 6582a3b and supplies synthetic,
 read-only service responses. It is documented in ../browser-harness/.
 
 I use these expected rules in my financial and achievement cases:
@@ -105,7 +105,7 @@ My original BB-01 observation used the ordinary application's displayed
 dataset. Its data-service type and record IDs remain unconfirmed.
 
 For five additional cases, I used a clearly labeled simulated read-only
-service around the original App.jsx. I selected each fixture separately,
+service around the unchanged corrected App.jsx at 6582a3b. I selected each fixture separately,
 allowed the page to reload, and inspected the actual dashboard or
 achievement card.
 
@@ -187,7 +187,7 @@ I will keep actual prompts, response use, and review decisions accurate.
 
 The team must retain at least three focused AI-use records with the
 required context and review details. Kyle reports these in his AI log;
-I still need to confirm the final submission links and attribution.
+the December 8 review confirmed the [team AI log](../../kyle/AI_TESTING_LOG.md), [review decisions](../../kyle/REVIEW_DECISIONS.md) and recorded attribution.
 
 ## 6. My risks and mitigation
 
@@ -223,12 +223,12 @@ blocked cases or live quest verification.
 
 | Criterion | Current status |
 | --- | --- |
-| Test plan includes all required planning categories. | Written; final team review pending. |
+| Test plan includes all required planning categories. | Documentation reviewed in PR #9; see the [review record](../../reviews/2026-12-08-pr9-review.md). |
 | At least six black-box cases executed across two techniques. | Six executed and passed; simulated-service scope disclosed. |
 | At least two defect reports include the required fields. | Written and updated with local retest evidence. |
 | Corrections and unresolved risks have clear dispositions. | Local correction evidence retained; live verification and open findings disclosed. |
-| Actual AI-use records are complete and linked. | Final cross-check pending. |
-| My repository contributions are recorded. | Commits pushed through PR #9; final contribution summary check pending. |
+| Actual AI-use records are complete and linked. | Team log, decisions and Bashir's transparency record checked and linked; actual prompts preserved. |
+| My repository contributions are recorded. | Commits in PR #9 and contribution summaries checked; PR #10 already merged. |
 | Both partners participate in presentation and demonstration. | Pending shared work. |
 
 I do not claim that the entire project is complete merely because the
@@ -245,7 +245,7 @@ and shared deliverables must be addressed in the final assessment.
 - Six browser execution records and screenshot evidence.
 - Two defect reports with original and local retest evidence.
 - Reproducible browser fixture tooling.
-- AI transparency documentation requiring final review.
+- AI transparency documentation, cross-checked with the team records in the December 8 review.
 
 ### Recorded repository milestones
 

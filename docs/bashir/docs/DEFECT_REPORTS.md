@@ -3,7 +3,7 @@
 **Author:** Bashir Abdulkadir  
 **Partner:** Kyle Kitching  
 **Course:** AD361 — Application Testing  
-**Last updated:** November 27, 2026
+**Original retest record:** November 27, 2026. **Status reconciliation:** December 8, 2026.
 
 ## My testing and evidence
 
@@ -86,7 +86,7 @@ duplicate rewards. The proposed SQL migration has not been applied to
 Supabase according to his handoff, and the corrected frontend depends
 on that migration.
 
-Correction reference: PR #10, tests/kyle-static-whitebox.
+Correction reference: [PR #10](https://github.com/ching202/CoinQuest/pull/10), approved and merged; live deployment is separate.
 
 My tested snapshot is commit:
 
@@ -159,7 +159,7 @@ count as completed.
 The corrected database workflow also handles existing false/null
 records by reusing them instead of inserting a duplicate.
 
-Correction reference: PR #10, tests/kyle-static-whitebox.
+Correction reference: [PR #10](https://github.com/ching202/CoinQuest/pull/10), approved and merged; live deployment is separate.
 
 My tested snapshot is commit:
 
@@ -223,9 +223,7 @@ I am not claiming that either finding has been corrected.
 I retain my original defect reports and diagnostic evidence, credit
 Kyle's correction work, and record my own successful local rerun.
 
-The local automated results do not complete my black-box browser
-testing. I still need at least six executed black-box cases across two
-techniques, with actual results and evidence.
+My separate black-box record now contains six browser passes across two techniques, with actual results and screenshots. Twelve planned cases remain blocked. Those six financial/achievement cases do not confirm the quest defects; browser/live quest confirmation remains pending. See [BLACK_BOX_TESTING.md](BLACK_BOX_TESTING.md).
 
 Neither defect is marked closed, and I am not claiming that the SQL
 migration has been deployed or that live integration has passed.

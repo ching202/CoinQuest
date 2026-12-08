@@ -45,7 +45,7 @@ BB-01, BB-02, and BB-03 used equivalence partitioning;
 BB-09, BB-10, and BB-11 used boundary value analysis.
 
 The five new cases and optional BB-01 replay used a simulated
-read-only service around the original App.jsx. BB-01 is counted
+read-only service around the unchanged corrected App.jsx at 6582a3b. BB-01 is counted
 once. Twelve planned cases remain blocked.
 
 I included screenshots, execution records, and the reproducible
@@ -68,35 +68,14 @@ remain open.
 
 ## My remaining work
 
-1. Confirm controlled test data and expected behavior with Kyle.
-2. Execute at least six black-box cases across two techniques.
-3. Record actual browser results, pass/fail status, and evidence.
-4. Complete browser confirmation of the corrected quest behavior in
-   an approved test environment.
-5. Keep my AI prompts and actual review decisions accurate.
-6. Commit and push my documentation updates to the existing PR #9.
-7. Prepare the presentation and demonstration with Kyle.
+The six-case minimum is documented: six browser cases passed and twelve remain blocked. My README link, test plan, contribution record and team AI links were reconciled in the December 8 review; see [current shared status](../PROJECT_STATUS.md).
 
+1. Agree with Kyle on priority cases and record results or explicit deferrals for the twelve blocked cases.
+2. Complete browser/live confirmation of corrected quest behavior if an appropriate integration environment is available; otherwise retain the limitation.
+3. Keep CQ-D001/CQ-D002 locally corrected and retested, with live verification pending; ST-03/ST-04 remain open.
+4. Prepare and deliver the shared presentation and demonstration, then check the final submission.
 
-1. Check that my test plan and other progress notes reflect
-   six executed cases and twelve blocked cases.
-2. Review the team's actual AI prompts and review decisions,
-   and confirm the final submission links to those records.
-3. Confirm my contribution summary includes my documentation,
-   browser testing, automated rerun, commits, and review work.
-4. Coordinate with Kyle on the pending migration and live
-   verification of the corrected quest behavior.
-5. Prepare and deliver the presentation and demonstration
-   with Kyle.
-6. Complete the final repository review and submit its URL.
-
-My six browser cases are documented with actual observations.
-The remaining blocked cases and live-verification limitations
-are retained in my reports.
-
-My automated rerun does not replace my black-box browser testing.
-The 18 browser cases remain unexecuted unless their individual records
-contain actual execution evidence.
+My browser observations and automated rerun remain separate evidence. No additional case is marked passed by this documentation update.
 
 ## AI transparency
 
@@ -114,4 +93,4 @@ I lead test planning, black-box testing, and defect documentation.
 Kyle leads static and white-box testing and the proposed corrections.
 We share review, presentation, and demonstration responsibilities.
 
-My work is in PR #9. Kyle's testing and correction package is in PR #10.
+My work is reviewed in [PR #9](https://github.com/ching202/CoinQuest/pull/9). Kyle's testing and correction package was approved by me and merged through [PR #10](https://github.com/ching202/CoinQuest/pull/10). See [the shared status](../PROJECT_STATUS.md) for remaining work.

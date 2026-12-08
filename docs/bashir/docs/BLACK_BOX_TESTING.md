@@ -14,7 +14,7 @@ I first observed BB-01 using the ordinary local application and supplied dashboa
 
 I also supplied an optional BB-01 fixture replay. I count BB-01 once, not twice. Three executed cases use equivalence partitioning and three use boundary value analysis. The screenshots establish actual browser rendering with the stated data, not just successful fixture verification or component-test output.
 
-The fixture mode imports Kyle's original App.jsx and replaces its service with read-only synthetic responses. I disclose this isolation explicitly. It does not verify Supabase connectivity, permissions, deployment, persistence, concurrency, or corrected quest completion. Twelve other planned cases remain blocked with their specific reasons.
+The fixture mode imports Kyle's unchanged corrected App.jsx at 6582a3b and replaces its service with read-only synthetic responses. I disclose this isolation explicitly. It does not verify Supabase connectivity, permissions, deployment, persistence, concurrency, or corrected quest completion. Twelve other planned cases remain blocked with their specific reasons.
 
 The original four AI-executed source diagnostics are preserved separately. They do not add to my browser case count.
 
@@ -68,7 +68,7 @@ I use whole-dollar neighbors for the initial savings display cases because the p
 
 ## 3. My test cases
 
-For each fixture execution, I selected the named case and let the page reload/reset its dataset, then inspected the original dashboard/profile/achievement outputs. BB-01’s original ordinary-page run used the existing visible dataset. The individual records distinguish actual execution from planned blocked procedures.
+For each fixture execution, I selected the named case and let the page reload/reset its dataset, then inspected the real dashboard/profile/achievement outputs. BB-01’s original ordinary-page run used the existing visible dataset. The individual records distinguish actual execution from planned blocked procedures.
 
 ### BB-01 — Positive balance
 
@@ -315,15 +315,15 @@ Kyle has proposed corrections in PR #10, and my local automated rerun passed. Br
 
 ## 6. My remaining work
 
-1. Copy the prepared report, screenshot evidence, and harness documentation into my documentation branch and check all links.
-2. Update my README/test-plan progress so they reflect six executed cases, rather than all cases being unexecuted.
-3. Review and record actual AI use/decisions, then commit and push the evidence update to PR #9.
-4. Keep the twelve blocked cases and open risks visible in the quality assessment; complete further checks as agreed with Kyle and the instructor.
-5. Keep CQ-D001/CQ-D002 browser/live confirmation and the SQL migration dependency separate. The fixture achievement tests do not close those defects.
-6. Prepare the shared presentation and demonstration with Kyle.
+The reports, screenshots and harness are already committed to PR #9. The December 8 review checked the case counts, links, source identity and screenshot hashes and independently replayed the six fixture cases; see [review verification](../../reviews/2026-12-08-pr9-review.md).
 
-Six executed cases across two techniques are now documented for the defined UI-with-simulated-service scope. This does not by itself establish that the full final project is complete or that any additional live-backend expectation has been met.
+1. Agree on which of the twelve blocked cases to execute next; retain an explicit reason for any deferral.
+2. Keep CQ-D001/CQ-D002 browser/live confirmation separate from the six financial/achievement cases. Corrected quest persistence depends on the database migration and appropriate integration verification.
+3. Include blocked cases, ST-03/ST-04 and integration limitations in the final quality assessment.
+4. Prepare the shared presentation and demonstration with Kyle.
+
+Six executed cases across two techniques are documented for the UI-with-simulated-service scope. This does not establish live-backend correctness or completion of the entire project.
 
 ## 7. My evidence and AI transparency
 
-AI helped organize this report, reconcile its counts, and compare the values in my screenshots with the expected calculations. My six browser results come from my supplied case-specific screenshots. AI-assisted setup supplied the synthetic data, but the original App component produced the visible values. Original source diagnostics and Kyle’s automated checks remain attributed separately. I will review the final document before submitting and keep its limited service scope explicit. Test planning, defects, AI records, contributions, and presentation requirements still need their own final review.
+AI helped organize this report, reconcile its counts, and compare the values in my screenshots with the expected calculations. My six browser results come from my supplied case-specific screenshots. AI-assisted setup supplied the synthetic data, but the real App component produced the visible values. Original source diagnostics and Kyle’s automated checks remain attributed separately. I will review the final document before submitting and keep its limited service scope explicit. Test planning, defects, AI records, contributions, and presentation requirements still need their own final review.

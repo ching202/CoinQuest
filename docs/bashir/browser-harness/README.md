@@ -9,6 +9,8 @@ node browser-tests/verify.mjs
 npm exec -- vite --config browser-tests/vite.config.mjs
 ```
 
-Open http://127.0.0.1:5180/browser-tests/index.html?case=BB-02 and select each case. A changed original App hash blocks startup. Read SOURCE_BASELINE.md for the adapter boundary and limitations. The original assistant-only startup limitation in that document is historical: Bashir subsequently started Vite 8.0.16 and supplied actual browser screenshots. The original verification log is preserved and is not recast as browser execution.
+Open http://127.0.0.1:5180/browser-tests/index.html?case=BB-02 and select each case. A changed baseline App hash blocks startup. Read SOURCE_BASELINE.md for the adapter boundary and limitations. The original assistant-only startup limitation in that document is historical: Bashir subsequently started Vite 8.0.16 and supplied actual browser screenshots. The original verification log is preserved and is not recast as browser execution.
 
 No live service access or database writes occur. The six results in BLACK_BOX_TESTING.md come from Bashir's screenshots, not the adapter verifier. Normal application startup/deployment is a separate mode.
+
+After PR #9 is integrated, the same setup can be copied from docs/bashir/browser-harness into frontend/browser-tests in the combined checkout. The App hash must still match corrected snapshot 6582a3b. The harness does not exercise quest writes.

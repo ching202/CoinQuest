@@ -2,7 +2,7 @@
 
 **Project:** CoinQuest — AD361 Final Project
 **Partners:** Bashir Abdulkadir and Kyle Kitching
-**Updated:** November 28, 2026
+**Execution record:** November 28, 2026. **Documentation reconciliation:** December 8, 2026
 
 CoinQuest is an existing application originally created by Kyle.
 This summary updates the earlier contribution record to include
@@ -12,7 +12,7 @@ Bashir's completed browser executions and documentation updates.
 
 | Area | Lead | Current evidence/status |
 | --- | --- | --- |
-| Test planning | Bashir | Updated plan in PR #9; final team review pending. |
+| Test planning | Bashir | Updated plan reviewed in PR #9; all required planning categories present. |
 | Black-box testing | Bashir | 18 designed cases; six distinct browser cases passed across equivalence partitioning and boundary value analysis; twelve cases remain blocked. |
 | Defect documentation | Bashir | CQ-D001 and CQ-D002 retain original evidence and local retest results; live verification remains pending. |
 | Static testing | Kyle | Guided App.jsx review, four findings, and successful ESLint. Kyle accepted two corrections and retained ST-03/ST-04 as open. |
@@ -38,7 +38,7 @@ recorded actual results, and pushed the evidence and reproducible
 fixture setup in commit 4e41de6.
 
 The five new cases and optional BB-01 replay used a simulated
-read-only service around the original App.jsx. I counted BB-01
+read-only service around the unchanged corrected App.jsx at 6582a3b. I counted BB-01
 once. These results do not establish live Supabase integration.
 
 I personally reran Kyle's automated checks at commit
@@ -74,7 +74,7 @@ and browser observations remain distinguished from AI-generated work.
 
 ## Remaining shared work
 
-1. Complete final partner review and check repository links.
+1. Retain the [December 8 review](../../reviews/2026-12-08-pr9-review.md) and recheck final submission links after presentation artifacts are added.
 2. Keep both partners' required deliverables accessible in the
    final submission.
 3. Resolve or explicitly document the migration dependency,
@@ -92,4 +92,5 @@ presentation, deployment, or final submission is complete.
 ## Pull requests
 
 - Bashir: https://github.com/ching202/CoinQuest/pull/9
-- Kyle: https://github.com/ching202/CoinQuest/pull/10
+- Kyle: https://github.com/ching202/CoinQuest/pull/10 (approved by Bashir and merged).
+Current shared status: [PROJECT_STATUS.md](../../PROJECT_STATUS.md). The December 8 cleanup/reverification was performed with Codex at Kyle's request and does not add personal execution claims for either student.

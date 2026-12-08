@@ -1,0 +1,26 @@
+✔ SQL-01 saves XP and completion together, leaving another profile unchanged (4141.0203ms)
+✔ SQL-D01 rolls back XP when completion insert fails after the profile update (46.9745ms)
+✔ SQL-D02 completes an existing false row without inserting a duplicate (28.2485ms)
+✔ SQL-D02 completes an existing null row without inserting a duplicate (16.2294ms)
+✔ SQL-02 rolls back the attempted reward and preserves an incomplete row on failure (17.7146ms)
+✔ SQL-03 retry awards XP once and retains one completion (12.2007ms)
+✔ SQL-04 different quests accumulate rewards using the latest stored XP (9.5819ms)
+✔ SQL-05 XP 98 plus one produces 99 at level 1 (10.9385ms)
+✔ SQL-05 XP 99 plus one produces 100 at level 2 (11.4933ms)
+✔ SQL-05 XP 100 plus one produces 101 at level 2 (15.1837ms)
+✔ SQL-06 rejects unavailable input 90000000-0000-4000-8000-000000000001/10000000-0000-4000-8000-000000000001 without writes (14.5696ms)
+✔ SQL-06 rejects unavailable input 00000000-0000-4000-8000-000000000001/90000000-0000-4000-8000-000000000001 without writes (14.7997ms)
+✔ SQL-06 rejects unavailable input null/10000000-0000-4000-8000-000000000001 without writes (12.5394ms)
+✔ SQL-06 rejects unavailable input 00000000-0000-4000-8000-000000000001/null without writes (9.9169ms)
+✔ SQL-07 rejects a negative reward without writes (14.9278ms)
+✔ SQL-08 unique index rejects duplicate profile/quest pairs (11.5026ms)
+✔ SQL-09 function uses invoker rights and a fixed empty search path (9.9426ms)
+✔ SQL-10 migration refuses pre-existing duplicates and preserves those rows (1621.6559ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6515.1779

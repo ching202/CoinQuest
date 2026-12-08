@@ -13,7 +13,7 @@ Author: Bashir Abdulkadir. The files below are unchanged copies of my shared scr
 | [BB10-xp100.png](BB10-xp100.png) | image(20261128-194657).png | BB10; Simulated read-only service; actual App rendered in browser. |
 | [BB11-xp101.png](BB11-xp101.png) | image(20261128-194720).png | BB11; Simulated read-only service; actual App rendered in browser. |
 
-The original BB-01 screenshots were supplied November 27, 2026 Pacific; the fixture screenshots November 28. The fixture App baseline is 6582a3bc0e90a158b6428b7af431c150f9706012 plus the documented overlay. The adapter checks the original App hash, supplies synthetic data, and disables writes. Browser/OS versions were recorded separately as Chrome 158.0.8127.38 and Windows 11 26H2 build 26300.10075; not freshly measured in every screenshot.
+The original BB-01 screenshots were supplied November 27, 2026 Pacific; the fixture screenshots November 28. The fixture App baseline is 6582a3bc0e90a158b6428b7af431c150f9706012 plus the documented overlay. The adapter checks the corrected baseline App hash, supplies synthetic data, and disables writes. Browser/OS versions were recorded separately as Chrome 158.0.8127.38 and Windows 11 26H2 build 26300.10075; not freshly measured in every screenshot.
 
 BB-01 is counted once despite having both original and replay evidence. These screenshots do not establish live quest completion, rollback, migration deployment, or the twelve unexecuted cases.
 

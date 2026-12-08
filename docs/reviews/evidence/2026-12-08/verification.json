@@ -1,0 +1,156 @@
+{
+  "reviewDate": "2026-12-08",
+  "main": "191ca228acfa4e5ffc346a75388def4b5523ba6b",
+  "pr9": "eb1cf31c15f76ff270e330f945106d4faa683711",
+  "scope": "Isolated local combination; no GitHub merge or database change",
+  "hashes": [
+    {
+      "file": "BB01-dashboard.png",
+      "recorded": "a4f0b3b6045d5463615981a303f85c6793a80bf5a9a5d9993c1677e1b08a1a2a",
+      "actual": "a4f0b3b6045d5463615981a303f85c6793a80bf5a9a5d9993c1677e1b08a1a2a",
+      "matches": true
+    },
+    {
+      "file": "BB01-transactions.png",
+      "recorded": "1daa77d3423306b9b7de4753da77bee33f8fc26586334a474dc91be26c48af68",
+      "actual": "1daa77d3423306b9b7de4753da77bee33f8fc26586334a474dc91be26c48af68",
+      "matches": true
+    },
+    {
+      "file": "BB01-fixture-replay.png",
+      "recorded": "f9f1ddeb866fe960619dac390d70f1ad878a16c4181bd974ee635b3fd8050d00",
+      "actual": "f9f1ddeb866fe960619dac390d70f1ad878a16c4181bd974ee635b3fd8050d00",
+      "matches": true
+    },
+    {
+      "file": "BB02-equal-balance.png",
+      "recorded": "a2bfe2c451aa321693a3c76bd021b7706a606e71f88ab4f455d9e7d2bfe354d5",
+      "actual": "a2bfe2c451aa321693a3c76bd021b7706a606e71f88ab4f455d9e7d2bfe354d5",
+      "matches": true
+    },
+    {
+      "file": "BB03-negative-balance.png",
+      "recorded": "23f6d7b9e25e9342bf65e16058eeeee1ca6e7dc8aea4af18cfd20fbb8dac8790",
+      "actual": "23f6d7b9e25e9342bf65e16058eeeee1ca6e7dc8aea4af18cfd20fbb8dac8790",
+      "matches": true
+    },
+    {
+      "file": "BB09-xp99.png",
+      "recorded": "4b13e21a4874e54ec56717287d28e15b04f63ddd73c2307613332e31b45a0732",
+      "actual": "4b13e21a4874e54ec56717287d28e15b04f63ddd73c2307613332e31b45a0732",
+      "matches": true
+    },
+    {
+      "file": "BB10-xp100.png",
+      "recorded": "07e7812cc9149d11c3a88c6aa4389cd510c48c0433c5b22ad23d6ccfec0f6d87",
+      "actual": "07e7812cc9149d11c3a88c6aa4389cd510c48c0433c5b22ad23d6ccfec0f6d87",
+      "matches": true
+    },
+    {
+      "file": "BB11-xp101.png",
+      "recorded": "76a8b16a841c7781d7831696327a49dcb1a9ad9f5368023f104051d645965eef",
+      "actual": "76a8b16a841c7781d7831696327a49dcb1a9ad9f5368023f104051d645965eef",
+      "matches": true
+    }
+  ],
+  "linkCount": 27,
+  "brokenLinks": [],
+  "cases": [
+    {
+      "id": "BB-01",
+      "title": "Positive balance",
+      "status": "Pass."
+    },
+    {
+      "id": "BB-02",
+      "title": "Equal income and expenses",
+      "status": "Pass."
+    },
+    {
+      "id": "BB-03",
+      "title": "Negative balance",
+      "status": "Pass."
+    },
+    {
+      "id": "BB-04",
+      "title": "Zero income",
+      "status": "Blocked — the required controlled dataset has not yet been prepared and verified for this browser case."
+    },
+    {
+      "id": "BB-05",
+      "title": "Empty transactions",
+      "status": "Blocked — the required controlled dataset has not yet been prepared and verified for this browser case."
+    },
+    {
+      "id": "BB-06",
+      "title": "Below first level boundary",
+      "status": "Blocked — controlled quest/profile fixtures and approved integration setup are not yet confirmed. The corrected quest action requires its database RPC/migration."
+    },
+    {
+      "id": "BB-07",
+      "title": "At first level boundary",
+      "status": "Blocked — controlled quest/profile fixtures and approved integration setup are not yet confirmed. The corrected quest action requires its database RPC/migration."
+    },
+    {
+      "id": "BB-08",
+      "title": "Above first level boundary",
+      "status": "Blocked — controlled quest/profile fixtures and approved integration setup are not yet confirmed. The corrected quest action requires its database RPC/migration."
+    },
+    {
+      "id": "BB-09",
+      "title": "Below achievement threshold",
+      "status": "Pass."
+    },
+    {
+      "id": "BB-10",
+      "title": "At achievement threshold",
+      "status": "Pass."
+    },
+    {
+      "id": "BB-11",
+      "title": "Above achievement threshold",
+      "status": "Pass."
+    },
+    {
+      "id": "BB-12",
+      "title": "Below savings target",
+      "status": "Blocked — the required controlled dataset has not yet been prepared and verified for this browser case."
+    },
+    {
+      "id": "BB-13",
+      "title": "At savings target",
+      "status": "Blocked — the required controlled dataset has not yet been prepared and verified for this browser case."
+    },
+    {
+      "id": "BB-14",
+      "title": "Above savings target",
+      "status": "Blocked — the required controlled dataset has not yet been prepared and verified for this browser case."
+    },
+    {
+      "id": "BB-15",
+      "title": "Completed quest",
+      "status": "Blocked — controlled quest/profile fixtures and approved integration setup are not yet confirmed. The corrected quest action requires its database RPC/migration."
+    },
+    {
+      "id": "BB-16",
+      "title": "Incomplete quest record",
+      "status": "Blocked — controlled quest/profile fixtures and approved integration setup are not yet confirmed. The corrected quest action requires its database RPC/migration."
+    },
+    {
+      "id": "BB-17",
+      "title": "Quest completion fails without retaining a reward",
+      "status": "Blocked — a controlled transactional failure scenario and approved corrected-app integration setup are not yet available."
+    },
+    {
+      "id": "BB-18",
+      "title": "Transaction fetch fails",
+      "status": "Blocked — a controlled browser request-failure scenario has not yet been prepared."
+    }
+  ],
+  "componentTests": {
+    "passed": 37,
+    "failed": 0,
+    "pending": 0
+  },
+  "appHash": "29460de0075467c06ef6316af0cbbb2a798ff6edce293815785afac10c17942a"
+}

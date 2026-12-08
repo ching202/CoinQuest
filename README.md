@@ -2,6 +2,14 @@
 
 CoinQuest is a gamified student budgeting application designed to help users build better financial habits through quests, achievements, XP progression, savings goals, and transaction tracking.
 
+## Final-project testing contribution
+
+Start with the [current project status and remaining work](docs/PROJECT_STATUS.md), [Bashir's testing package](docs/bashir/README.md), and [Kyle's testing walkthrough](docs/kyle/START_HERE.md). The [partner contribution summary](docs/kyle/CONTRIBUTION_SUMMARY.md) links both partners' records.
+
+Recorded results: six distinct browser cases passed across two techniques; twelve planned cases remain blocked. The corrected component suite has 37 passing cases and the local SQL suite has 18; lint and build pass. Browser fixtures use a simulated read-only service, and SQL checks use local PGlite.
+
+The quest fixes were accepted by Kyle, approved by Bashir, and merged through [PR #10](https://github.com/ching202/CoinQuest/pull/10). Bashir's documentation and evidence are reviewed in [PR #9](https://github.com/ching202/CoinQuest/pull/9). Live quest completion requires the SQL migration; installation and live verification remain unverified. Read [the correction and preflight notes](docs/kyle/CORRECTION_REVIEW.md) before using the corrected frontend against Supabase. ST-03/ST-04 remain open; the shared presentation and demonstration remain to prepare.
+
 ## Features
 
 * User Profiles
@@ -40,7 +48,7 @@ CoinQuest is a gamified student budgeting application designed to help users bui
 * achievements
 * user_quests
 
-## Current Progress
+## Original development milestones
 
 * Created Supabase project
 * Designed PostgreSQL relational database schema

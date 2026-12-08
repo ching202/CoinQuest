@@ -3,13 +3,13 @@ Author: Bashir Abdulkadir
 
 Project: CoinQuest — AD361 final project
 
-Updated: November 28, 2026
+Original activity record: November 28, 2026. Link/status reconciliation: December 8, 2026.
 What AI helped me do
 AI helped draft and organize my test plan, black-box cases, defect reports, and progress updates. It also inspected the original source, executed limited simulated source diagnostics, and prepared the read-only browser fixture setup.
 
 I personally ran the local automated commands, supplied their terminal output, selected browser scenarios, and supplied screenshots of the actual rendered application. Six distinct browser cases are recorded as passed: BB-01, BB-02, BB-03, BB-09, BB-10, and BB-11. Twelve planned cases remain blocked.
 
-The five new browser cases and optional BB-01 replay used a clearly labeled simulated read-only service around Kyle's original App.jsx. I count BB-01 once. This is browser execution with controlled responses, not live Supabase integration or verification of deployed quest corrections.
+The five new browser cases and optional BB-01 replay used a clearly labeled simulated read-only service around Kyle's unchanged corrected App.jsx at 6582a3b. I count BB-01 once. This is browser execution with controlled responses, not live Supabase integration or verification of deployed quest corrections.
 
 I distinguish my own command/browser execution from AI-generated code, AI-executed diagnostics, and Kyle's work. AI assistance was substantial; I do not describe it as only spelling or formatting help.
 My actual AI-use history
@@ -39,7 +39,7 @@ Response and use: AI corrected the partition example and totals, retained BB-01'
 
 My review and disposition: I kept BB-01 counted once, preserved blocked cases, and used case-specific screenshots for the five new passes. I did not replace missing observations with Kyle's component-test results. I copied the revised report and evidence into my branch and pushed the updates.
 
-Verification: The screenshots show the original App's visible financial values and achievement states. The full six-case evidence package was pushed in commit 4e41de6. Expected/actual results and links are in BLACK_BOX_TESTING.md and BROWSER_EXECUTION_UPDATE.md.
+Verification: The screenshots show the real App's visible financial values and achievement states. The full six-case evidence package was pushed in commit 4e41de6. Expected/actual results and links are in BLACK_BOX_TESTING.md and BROWSER_EXECUTION_UPDATE.md.
 
 Limits: The original BB-01 service type remains unconfirmed. Fixture results do not verify live Supabase, database permissions, concurrency, or persistence. This prompt depended on substantial supplied context; I do not claim its wording alone was a well-specified focused prompt.
 3. Package my original screenshot evidence
@@ -63,7 +63,7 @@ After discussing the missing browser-data setup, I supplied CoinQuest-kyle-revie
 
 The assistant's initial checks verified fixture/source compatibility, not browser rendering. I then installed the files, ran the fixture verifier and Vite server, selected cases, and supplied actual browser screenshots. Those later observations support the five new browser results.
 
-The fixture adapter supplies data; the original App.jsx computes and renders the financial values and achievement status. The original component is hash-checked by the fixture configuration. No live credentials or database writes are required in this mode.
+The fixture adapter supplies data; the corrected App.jsx at 6582a3b computes and renders the financial values and achievement status. The baseline component is hash-checked by the fixture configuration. No live credentials or database writes are required in this mode.
 
 Reproduction instructions are in ../browser-harness/README.md.
 My independent local command rerun
@@ -78,20 +78,20 @@ AI helped interpret the output, but the command execution shown in my supplied P
 Team requirement: focused AI-assisted testing
 The project requires at least three focused AI uses with complete prompts, activity, context, response use, and accepted/revised/rejected decisions. This requirement is for our partnered project; I do not claim that my broad requests alone satisfy it.
 
-Kyle's supplied branch contains four actual activities in docs/kyle/AI_TESTING_LOG.md:
+Kyle's log, now included in main, contains four actual activities in docs/kyle/AI_TESTING_LOG.md:
 1. Static source review.
 2. White-box design and automated demonstrations.
 3. Evidence-based explanation of the XP failure.
 4. Correction review before deployment.
 That log preserves prompts, context, response use, verification, and Kyle's scoped decisions. REVIEW_DECISIONS.md records his acceptance of the two fixes and decision to leave ST-03/ST-04 open. Those are Kyle's decisions, not decisions I will attribute to myself.
 
-The source log reviewed for this documentation update is at commit 6582a3bc0e90a158b6428b7af431c150f9706012. The team should keep that log and its evidence accessible in the final submission, not merely reference unavailable files from an unmerged branch.
+The source log reviewed for the November record is at commit 6582a3bc0e90a158b6428b7af431c150f9706012. PR #10 has since been approved and merged; the team log and review decisions are available on main. The December 8 documentation review verified the following links without changing the recorded prompts.
 
-Team AI log on Kyle's branch
+[Team AI log on main](https://github.com/ching202/CoinQuest/blob/main/docs/kyle/AI_TESTING_LOG.md)
 
-Kyle's review decisions
+[Kyle's review decisions on main](https://github.com/ching202/CoinQuest/blob/main/docs/kyle/REVIEW_DECISIONS.md)
 
-I will confirm the final repository includes or links these team records. Proposed prompt templates from my earlier draft were not executed as written, so they are not presented here as completed interactions.
+These team records are included in main and linked above. Proposed prompt templates from my earlier draft were not executed as written, so they are not presented here as completed interactions.
 My review checklist
 - [x] I ran the local automated commands and supplied their terminal output.
 - [x] I supplied actual screenshots for six distinct browser cases.
@@ -100,6 +100,6 @@ My review checklist
 - [x] I updated my reports instead of marking all planned cases passed.
 - [ ] I can explain my partitions, boundary values, and fixture limitations without relying on AI wording.
 - [ ] Kyle and I have completed the final review of requirements and remaining risks.
-- [ ] I have checked that the team's complete focused AI log and review decisions are accessible in the final submission.
+- [x] Team AI log and review-decision links are accessible on main (verified by Codex during Kyle's December 8 documentation review; not attributed as a new personal check by Bashir).
 - [ ] I have finished my presentation and demonstration portion with Kyle.
 Checked items are supported by the supplied command history, screenshots, or commits. Unchecked items remain pending rather than being assumed complete.

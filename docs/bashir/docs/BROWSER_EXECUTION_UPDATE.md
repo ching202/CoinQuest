@@ -2,7 +2,7 @@
 
 **Bashir Abdulkadir — November 28, 2026**
 
-I have recorded six distinct browser cases with expected/actual results and screenshots. My original BB-01 used the ordinary page; the later BB-01 replay and five new cases used a clearly labeled simulated read-only service around Kyle's unchanged App.jsx. I count BB-01 once.
+I have recorded six distinct browser cases with expected/actual results and screenshots. My original BB-01 used the ordinary page; the later BB-01 replay and five new cases used a clearly labeled simulated read-only service around Kyle's unchanged corrected App.jsx at 6582a3b. I count BB-01 once.
 
 | Case | Technique | Actual observation | Result |
 | --- | --- | --- | --- |
@@ -15,10 +15,8 @@ I have recorded six distinct browser cases with expected/actual results and scre
 
 Totals: 18 designed, 6 executed, 6 passed, 0 failed, 12 blocked. Full records are in BLACK_BOX_TESTING.md and images in ../evidence/browser/. Reproduction tooling is in ../browser-harness/.
 
-This demonstrates UI behavior with controlled data. It does not demonstrate live Supabase integration or close the quest defects. ST-03/ST-04, the migration dependency, final AI review/contribution records, and presentation/demo remain separate work. No PR approval, merge, or deployment is claimed.
+This demonstrates UI behavior with controlled data. It does not demonstrate live Supabase integration or close the quest defects. ST-03/ST-04, the migration dependency, browser/live quest confirmation and presentation/demo remain separate work. These browser results do not establish database deployment.
 
-## Text to update my README progress section
+## December 8 review update
 
-I executed six distinct browser cases across equivalence partitioning and boundary value analysis: BB-01, BB-02, BB-03, BB-09, BB-10, and BB-11. All six matched the expected results. Twelve other planned cases remain blocked. The five new cases and optional BB-01 replay used a clearly labeled simulated read-only service around the original App.jsx. This does not establish live Supabase integration or corrected quest persistence. My full records and screenshots are linked in docs/BLACK_BOX_TESTING.md and docs/BROWSER_EXECUTION_UPDATE.md.
-
-I will replace outdated all-unexecuted/one-passed wording rather than append contradictory counts. My test plan's history should retain original plans while reflecting these current observations.
+The counts above are reflected in the README and plan. Team AI links and contribution records were checked; PR #10 is approved and merged. See [the review record](../../reviews/2026-12-08-pr9-review.md) and [current shared status](../../PROJECT_STATUS.md). Bashir's six historical observations remain separate from Codex's later fixture replay.
