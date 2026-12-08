@@ -1,5 +1,7 @@
 # Restored Supabase schema review
 
+**Historical record:** The dated observations and decisions below are preserved. For subsequent PR approval/merge, Bashir's six browser results and remaining work, see [current shared status](../PROJECT_STATUS.md).
+
 **Date:** November 24, 2026. **Project:** CoinQuest, `wkosszjasogusmogumcj`. **Method:** read-only inspection of the authenticated Supabase dashboard in Chrome, Table Editor > Definition. The project had finished restoration and its table definitions were accessible.
 
 No SQL was executed. No test rows, schemas, permissions, or database settings were changed. The inspection supports schema conclusions; it is not a live reproduction of the application defects.

@@ -1,6 +1,6 @@
 # Local correction review: CQ-D001 and CQ-D002
 
-Prepared November 24, 2026 by Codex with Kyle's continuing instructions. Status: implemented and tested locally; accepted by Kyle after guided review; partner review, live database inspection, deployment and integration verification pending. Bashir retains ownership/credit for defect documentation. See [GITHUB_HANDOFF.md](GITHUB_HANDOFF.md) for current GitHub publication status.
+Prepared November 24, 2026 by Codex with Kyle's continuing instructions. Status: implemented and tested locally; accepted by Kyle after guided review; approved by Bashir and merged through PR #10; live database inspection, deployment and integration verification pending (status updated December 8). Bashir retains ownership/credit for defect documentation. See [GITHUB_HANDOFF.md](GITHUB_HANDOFF.md) for current GitHub publication status.
 
 ## Correction and reasoning
 

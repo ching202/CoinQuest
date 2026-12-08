@@ -4,9 +4,11 @@ CoinQuest is a gamified student budgeting application designed to help users bui
 
 ## Final-project testing contribution
 
-Kyle's [testing walkthrough](docs/kyle/START_HERE.md) links the static review, automated tests, before/after evidence, coverage, and AI-use record. See the [partner contribution summary](docs/kyle/CONTRIBUTION_SUMMARY.md) and [handoff to Bashir](docs/kyle/BASHIR_HANDOFF.md).
+Start with the [current project status and remaining work](docs/PROJECT_STATUS.md), [Bashir's testing package](docs/bashir/README.md), and [Kyle's testing walkthrough](docs/kyle/START_HERE.md). The [partner contribution summary](docs/kyle/CONTRIBUTION_SUMMARY.md) links both partners' records.
 
-This branch proposes an atomic quest-completion RPC. The automated tests use synthetic local data and need no live Supabase access. Live quest completion on this branch requires the reviewed SQL migration; Kyle has accepted the two fixes after guided review; partner review, deployment and live verification remain pending. Read [CORRECTION_REVIEW.md](docs/kyle/CORRECTION_REVIEW.md) before using the changed frontend against Supabase.
+Recorded results: six distinct browser cases passed across two techniques; twelve planned cases remain blocked. The corrected component suite has 37 passing cases and the local SQL suite has 18; lint and build pass. Browser fixtures use a simulated read-only service, and SQL checks use local PGlite.
+
+The quest fixes were accepted by Kyle, approved by Bashir, and merged through [PR #10](https://github.com/ching202/CoinQuest/pull/10). Bashir's documentation and evidence are reviewed in [PR #9](https://github.com/ching202/CoinQuest/pull/9). Live quest completion requires the SQL migration; installation and live verification remain unverified. Read [the correction and preflight notes](docs/kyle/CORRECTION_REVIEW.md) before using the corrected frontend against Supabase. ST-03/ST-04 remain open; the shared presentation and demonstration remain to prepare.
 
 ## Features
 
@@ -46,7 +48,7 @@ This branch proposes an atomic quest-completion RPC. The automated tests use syn
 * achievements
 * user_quests
 
-## Current Progress
+## Original development milestones
 
 * Created Supabase project
 * Designed PostgreSQL relational database schema

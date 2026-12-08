@@ -10,10 +10,10 @@ Published November 24, 2026 (America/New_York), through the connected GitHub acc
 
 The publication was authorized by Kyle's request to complete his portion, report back to Bashir and handle the necessary GitHub work. The connected account and commit attribution were verified as ching202. Code, tests, reports and command execution were prepared with Codex assistance.
 
-## Review status
+## Current review status — December 8, 2026
 
-Kyle completed the guided App.jsx comparison and explicitly accepted both fixes, with ST-03/ST-04 left open. His exact decision is in [REVIEW_DECISIONS.md](REVIEW_DECISIONS.md). PR #10 is ready for partner review; the proposed SQL migration has not been applied to Supabase and live verification remains pending. This review does not authorize a merge or claim a completed deployment.
+Kyle accepted both fixes after guided review and retained ST-03/ST-04 as open. Bashir subsequently [approved PR #10](https://github.com/ching202/CoinQuest/pull/10#pullrequestreview-6094529498), and it was merged into main as 191ca228acfa4e5ffc346a75388def4b5523ba6b. The original November publication/review above describes the earlier state.
 
-Neither PR was merged. Bashir's source files were not changed. His handoff identifies the broken AI-document link, remaining actual black-box execution, stale notes and suggested defect statuses.
+Bashir's six browser passes and updated defect/AI/contribution records are reviewed in [PR #9](https://github.com/ching202/CoinQuest/pull/9). Kyle authorized correction of stale documentation and completion of that review/merge on December 8. See [the review record](../reviews/2026-12-08-pr9-review.md) and the PR's live status for the final approval/merge event. Both partners' commit history is preserved.
 
-See [MANUAL_REVIEW_GUIDE.md](MANUAL_REVIEW_GUIDE.md), [CONTRIBUTION_SUMMARY.md](CONTRIBUTION_SUMMARY.md) and [BASHIR_HANDOFF.md](BASHIR_HANDOFF.md) for next steps. The GitHub PR's Commits tab is the current full history, including publication-record updates.
+The December review updates documentation; it does not change application logic or apply the SQL migration. Browser/live quest confirmation remains pending. The [shared status](../PROJECT_STATUS.md) tracks remaining work, and the PR Commits tabs retain the full repository history.

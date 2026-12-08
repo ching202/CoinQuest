@@ -8,7 +8,7 @@
 
 **File reviewed:** original `frontend/src/App.jsx`, now preserved at [evidence/before-fixes/App.jsx](evidence/before-fixes/App.jsx).
 
-**Correction update:** CQ-D001 and CQ-D002 are now corrected and retested locally: 37 component and 18 SQL cases pass. Live verification and final team acceptance remain pending. See [CORRECTION_REVIEW.md](CORRECTION_REVIEW.md). The source line numbers and original observations below refer to the archived baseline; ST-03/ST-04 remain open.
+**Correction update:** CQ-D001 and CQ-D002 are now corrected and retested locally: 37 component and 18 SQL cases pass. Bashir approved the fixes and PR #10 was merged; live verification remains pending (December 8 status). See [CORRECTION_REVIEW.md](CORRECTION_REVIEW.md). The source line numbers and original observations below refer to the archived baseline; ST-03/ST-04 remain open.
 
 **Status:** Guided, AI-assisted source comparison completed; Kyle accepted CQ-D001/CQ-D002 and explicitly chose to leave ST-03/ST-04 open. See [REVIEW_DECISIONS.md](REVIEW_DECISIONS.md) for his exact decision and review scope.
 
@@ -42,7 +42,7 @@ Line numbers refer to the archived original baseline file. Inspect the linked co
 - **Recommendation:** After inspecting the actual schema and policies, use an atomic database operation that records completion and updates XP together, with duplicate protection. Swapping the two client writes alone merely changes which partial result can remain.
 - **Related report:** Bashir's CQ-D001, BB-17, and SV-02 in PR #9.
 - **Confirmation design:** Start at XP 90, reward 10. Allow the profile update and fail the completion insert. Require stored XP to remain 90 when completion fails. Then verify successful completion and repeated attempts.
-- **Current status:** Locally corrected and retested. Original failure preserved; local SQL rollback passes. Kyle accepted the correction after the guided comparison. Code is committed in PR #10; partner review and live integration verification remain pending.
+- **Current status:** Locally corrected and retested. Original failure preserved; local SQL rollback passes. Kyle accepted the correction after the guided comparison. Code was approved by Bashir and merged through PR #10; live integration verification remains pending.
 
 ### ST-02: Completion classification ignores the completed flag
 
@@ -53,7 +53,7 @@ Line numbers refer to the archived original baseline file. Inspect the linked co
 - **Recommendation:** Consistently check completion status and decide whether completion updates an existing incomplete row or inserts a new one. Inspect separate indexes/triggers and respect uniqueness rules before choosing a write strategy.
 - **Related report:** Bashir's CQ-D002, BB-16, and SV-01 in PR #9.
 - **Confirmation design:** Compare false, true, absent, and another user's completion records. A false row should remain available under the proposed rule.
-- **Current status:** Locally corrected and retested, including completion of existing false/null rows. The real column's false default was verified read-only. Kyle accepted the correction. Partner review and live integration verification remain pending. See CORRECTION_REVIEW.md.
+- **Current status:** Locally corrected and retested, including completion of existing false/null rows. The real column's false default was verified read-only. Kyle accepted the correction. Bashir approved PR #10; live integration verification remains pending. See CORRECTION_REVIEW.md.
 
 ### ST-03: Failed transaction retrieval can look like a true zero balance
 
@@ -109,7 +109,7 @@ The audit concerns package advisories, not eleven proven exploitable defects in 
 - ST-04: **Leave open**, as Kyle requested. No invalid-target correction is claimed.
 - Original XP explanation: **Retained unchanged**, at Kyle's request.
 - Automated checks: **Executed by Codex**; recorded results are 37 component and 18 local SQL cases passing, clean lint and successful build. No student command rerun is claimed.
-- PR status and commits: see [GITHUB_HANDOFF.md](GITHUB_HANDOFF.md). Partner review, live deployment and integration verification remain separate.
+- PR status and commits: see [GITHUB_HANDOFF.md](GITHUB_HANDOFF.md). Bashir approved PR #10; live deployment and integration verification remain separate.
 
 ### Kyle's selected CQ-D001 explanation
 

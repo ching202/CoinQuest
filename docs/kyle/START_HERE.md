@@ -1,6 +1,6 @@
 # Kyle's static and white-box testing walkthrough
 
-Updated November 24, 2026. The branch tests/kyle-static-whitebox contains two proposed corrections, tests, and evidence. See [GITHUB_HANDOFF.md](GITHUB_HANDOFF.md) for publication status. No changes have been deployed to Supabase; Bashir's source files are unchanged.
+Updated December 8, 2026. The two corrections, tests and evidence were approved by Bashir and merged through PR #10. See [current shared status](../PROJECT_STATUS.md), [Bashir's testing package](../bashir/README.md) and [GITHUB_HANDOFF.md](GITHUB_HANDOFF.md). Live deployment and integration verification remain unverified.
 
 ## What changed
 
@@ -47,14 +47,14 @@ The test:baseline script retains its earlier name for the 28 ordinary/characteri
 ## What to finish with Bashir
 
 - Kyle's guided review is recorded in [REVIEW_DECISIONS.md](REVIEW_DECISIONS.md): both fixes accepted; ST-03/ST-04 retained as open. Keep those dispositions with the final report.
-- Give Bashir the before/after evidence for CQ-D001 and CQ-D002. Suggested status: **locally corrected and retested; live integration verification pending**. Bashir owns the final defect records.
+- Bashir has incorporated the before/after evidence in CQ-D001/CQ-D002. Status: **locally corrected and retested; browser/live integration verification pending**. Bashir owns those defect records.
 - Once the dashboard is reachable, complete the database preflight, agree on deployment, and test the real app with controlled data. Do not deploy only the frontend or silently repair historical XP.
 - ST-03 (read errors displayed as empty data) and ST-04 (zero savings target) remain open by Kyle's decision; include them in the final quality assessment.
 - Four actual AI-supported activities are documented with real prompts, response use, evidence and Kyle's review decisions. Separate chats are not required.
-- PR #10 is ready for Bashir's review. Presentation remains a later joint step; live deployment/verification is still pending.
+- PR #10 is approved and merged. Bashir's six browser passes and documentation have been reviewed; twelve planned cases remain blocked. Presentation/demo remains joint work, and live deployment/verification remains pending.
 
 Kyle's latest confirmation accepts both fixes and leaves ST-03/ST-04 open after the guided comparison. The [manual-review guide](MANUAL_REVIEW_GUIDE.md) remains available as a reference. The [contribution summary](CONTRIBUTION_SUMMARY.md) and [Bashir handoff](BASHIR_HANDOFF.md) distinguish completed technical work from remaining student/team work.
 
-## Applying the package
+## Historical November package
 
-The ZIP includes source, SQL proposal, tests, and reports, without node_modules, dist, or Git metadata. The patch is based on main commit ae78c7005733e36c0e08c5d921938a7873c3181a; it includes local app corrections as well as testing work. Review it on a clean branch and run git apply --check before applying. It does not modify Bashir's documentation.
+The original November ZIP includes source, SQL proposal, tests, and reports, without node_modules, dist, or Git metadata. The patch is based on main commit ae78c7005733e36c0e08c5d921938a7873c3181a; it includes local app corrections as well as testing work. Review it on a clean branch and run git apply --check before applying. It does not modify Bashir's documentation.

@@ -91,4 +91,4 @@ PGlite has one connection, so this run does not test competing live transactions
 
 A lost response may occur after a successful commit. The UI therefore says it could not confirm completion, and retry asks for the saved result without another reward. The tests establish local idempotency, not real network behavior.
 
-ST-03 and ST-04 remain open. Green tests and coverage do not close untested requirements. Kyle's guided review and decisions are recorded. Bashir's review/defect updates, live verification and the shared presentation remain separate work.
+ST-03 and ST-04 remain open. Green tests and coverage do not close untested requirements. Kyle's guided review and decisions are recorded. Bashir's review and defect updates are recorded; live verification and the shared presentation remain separate work. See [current shared status](../PROJECT_STATUS.md).

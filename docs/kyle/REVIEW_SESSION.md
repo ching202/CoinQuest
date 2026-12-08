@@ -1,5 +1,7 @@
 # Guided review: original demonstrations
 
+**Historical record:** The dated observations and decisions below are preserved. For subsequent PR approval/merge, Bashir's six browser results and remaining work, see [current shared status](../PROJECT_STATUS.md).
+
 **Current update:** These notes preserve the original red-test demonstrations. The local corrections now pass 37 component and 18 SQL cases; see [CORRECTION_REVIEW.md](CORRECTION_REVIEW.md) and [WHITE_BOX_TESTING.md](WHITE_BOX_TESTING.md). No live deployment has occurred.
 
 Date: November 24, 2026. This records AI-assisted explanation and demonstration; it does not certify an independent manual review or live database integration.

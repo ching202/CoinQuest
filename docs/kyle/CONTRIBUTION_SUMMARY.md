@@ -4,14 +4,14 @@ Working record for the final project; presentation work is deferred until both p
 
 | Area | Lead | Current evidence/status |
 | --- | --- | --- |
-| Test planning | Bashir3355 | Plan prepared in [PR #9](https://github.com/ching202/CoinQuest/pull/9); team review pending |
-| Black-box testing | Bashir3355 | 18 designed cases and EP/BVA artifacts in PR #9; that PR still records 0 browser executions |
-| Defect documentation | Bashir3355 | CQ-D001/CQ-D002 reports in PR #9; Kyle's evidence is supplied for updates |
+| Test planning | Bashir3355 | Plan reviewed in [PR #9](https://github.com/ching202/CoinQuest/pull/9); required planning categories present |
+| Black-box testing | Bashir3355 | 18 designed cases; six distinct browser passes across EP/BVA with screenshots; twelve blocked; simulated-service scope disclosed |
+| Defect documentation | Bashir3355 | CQ-D001/CQ-D002 updated with original failures and local retest evidence; browser/live quest confirmation pending |
 | Static testing | Kyle / ching202 | Guided App.jsx comparison, four findings and successful ESLint; Kyle accepted two fixes and retained ST-03/ST-04 as open |
 | White-box testing | Kyle / ching202 | Real-component test suite, original 28 pass/2 fail, corrected 37 pass, coverage; code/tests prepared and executed with AI assistance |
 | Correction/confirmation support | Kyle, with Bashir reviewing | Two local corrections, SQL proposal and 18 passing local SQL cases; no live deployment |
 | AI-assisted testing | Kyle coordinating | Four actual activities/prompts, selected explanation and explicit review decisions recorded; see REVIEW_DECISIONS.md |
-| Repository collaboration | Both | Bashir has PR #9; Kyle has [PR #10](https://github.com/ching202/CoinQuest/pull/10) and separate implementation/report commits; handoff posted on #9 |
+| Repository collaboration | Both | Bashir's contribution is reviewed in PR #9; Kyle's [PR #10](https://github.com/ching202/CoinQuest/pull/10) was approved by Bashir and merged; both partners retain commit history |
 | Presentation and demonstration | Both | Still to prepare; both partners must speak and participate |
 
 ## Kyle's observed participation
@@ -22,10 +22,12 @@ The assistant wrote the proposed implementation, tests and documents and execute
 
 ## Handoff and remaining shared work
 
-Kyle's static/white-box testing package, AI-use documentation and guided review decisions are ready for Bashir's review. The original failures and locally passing confirmations are preserved, and the contribution has commits and a pull request.
+Bashir approved PR #10 and updated his defect records. The December 8 review verified his six browser cases, AI links and contribution record, and reran 37 component/18 local SQL cases, lint and build successfully. This later verification and documentation cleanup were performed by Codex at Kyle's request; Bashir's own earlier execution remains separately attributed.
 
-1. Bashir reviews PR #10 and updates his own defect records with the before/after evidence.
-2. The team addresses live database preflight, deployment and integration verification before claiming live defect closure; the corrected frontend requires the migration.
-3. Both partners prepare the final quality assessment, presentation and demonstration later.
+1. Agree on remaining case execution or explicit deferrals and resolve or retain the live integration limitation.
+2. Prepare the final quality assessment, presentation and demonstration together.
+3. Check final submission links and submit by the assignment deadline.
+
+See [current shared status](../PROJECT_STATUS.md), [the review record](../reviews/2026-12-08-pr9-review.md) and [Bashir's detailed contribution record](../bashir/docs/CONTRIBUTIONS.md).
 
 Bashir retains ownership of black-box execution and defect records. A passing component test is not a substitute for his browser case results. ST-03 and ST-04 remain open by Kyle's decision.

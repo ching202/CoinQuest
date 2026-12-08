@@ -1,5 +1,7 @@
 # AI-assisted testing record
 
+**Historical record:** The dated observations and decisions below are preserved. For subsequent PR approval/merge, Bashir's six browser results and remaining work, see [current shared status](../PROJECT_STATUS.md).
+
 Date: November 24, 2026. Tool: Codex. Student: Kyle Kitching (ching202).
 
 This records four actual activities in the same conversation. Separate chats are not required by the assignment. AI-01 and AI-02 share the actual initiating request; the distinct follow-up prompts below are preserved without inventing prompts after the fact. The assistant wrote code/documents and ran the checks. Kyle requested demonstrations, supplied their output, and selected an explanation.

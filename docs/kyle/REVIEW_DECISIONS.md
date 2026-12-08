@@ -1,5 +1,7 @@
 # Kyle's guided review decisions
 
+**Historical record:** The dated observations and decisions below are preserved. For subsequent PR approval/merge, Bashir's six browser results and remaining work, see [current shared status](../PROJECT_STATUS.md).
+
 Date: November 24, 2026. Reviewer: Kyle Kitching (ching202). Method: guided, AI-assisted comparison of the original App.jsx, the corrected App.jsx, and the completion SQL.
 
 ## Explicit decision

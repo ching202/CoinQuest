@@ -6,8 +6,8 @@ Kyle's assigned deliverables are in docs/kyle. Start with [START_HERE.md](START_
 
 | Report | Original evidence | Local correction/confirmation | Suggested status |
 | --- | --- | --- | --- |
-| CQ-D001 | Stored XP 100 after failed completion insert; screen XP 90 | One RPC; SQL-D01 forces failure after XP update and verifies XP 90/no completion; retry gets no duplicate reward | Accepted by Kyle; locally corrected and retested; partner review/live verification pending |
-| CQ-D002 | completed=false hides the available button and creates a completed card | True-flag classification; component test verifies availability then completion; SQL tests reuse false/null rows | Accepted by Kyle; locally corrected and retested; partner review/live verification pending |
+| CQ-D001 | Stored XP 100 after failed completion insert; screen XP 90 | One RPC; SQL-D01 forces failure after XP update and verifies XP 90/no completion; retry gets no duplicate reward | Accepted by Kyle; locally corrected and retested; approved by Bashir; browser/live quest verification pending |
+| CQ-D002 | completed=false hides the available button and creates a completed card | True-flag classification; component test verifies availability then completion; SQL tests reuse false/null rows | Accepted by Kyle; locally corrected and retested; approved by Bashir; browser/live quest verification pending |
 
 Original full results: 28 pass / 2 fail. Current component results: 37 pass / 0 fail. Local SQL results: 18 pass / 0 fail. App coverage: 97.97% statements and 98.64% branches. Lint and build passed. Full evidence and original source are retained.
 
@@ -15,13 +15,14 @@ The real completed column was observed as nullable with default false. This conf
 
 ## Requested review and follow-up
 
-1. Review the proposed corrections and link the evidence above from CQ-D001/CQ-D002. Preserve original failures and your discovery/report credit.
-2. Complete at least six of your black-box cases across two techniques with actual results. Your current PR #9 still records them as unexecuted; Kyle's component results do not replace those observations.
-3. Fix the README link to docs/AI_TRANSPARENCY.md in your package: your current PR contains docs/Myparts.md instead. Keep your final AI prompts and decisions accurate.
-4. Update stale setup notes after using the working test environment. The new automated tests run without live Supabase, but browser quest completion on the corrected app needs the proposed migration.
-5. Keep ST-03 (failed read looks empty) and ST-04 (zero target) as open findings unless the team agrees and verifies a correction.
+Bashir approved PR #10, reran the automated checks, updated the defect reports, and supplied six browser passes across two techniques. The README AI link is fixed and his actual AI history is preserved. PR #10 is merged; PR #9 contains his reviewed documentation and the December 8 reconciliation.
 
-Kyle has completed the guided App.jsx comparison, accepted both fixes and explicitly left ST-03/ST-04 open. His decisions are in [REVIEW_DECISIONS.md](REVIEW_DECISIONS.md). Presentation/demo work stays shared and comes later.
+1. Agree on results or deferrals for the twelve blocked browser cases.
+2. Resolve or retain the deployment/integration limitation before claiming live quest completion works.
+3. Keep ST-03 (failed read looks empty) and ST-04 (zero target) open unless a correction is agreed and verified.
+4. Prepare the final quality assessment and shared presentation/demo.
+
+Kyle's guided decisions remain in [REVIEW_DECISIONS.md](REVIEW_DECISIONS.md). See [current shared status](../PROJECT_STATUS.md) and [Bashir's browser record](../bashir/docs/BLACK_BOX_TESTING.md).
 
 ## Run the existing automated checks
 
@@ -37,4 +38,4 @@ npm run build
 
 Use Node 24.22.3 or another supported version from package.json. No live credentials are needed for these tests.
 
-Do not apply the SQL migration simply to run this suite. No live changes were made; inspect the preflight and CORRECTION_REVIEW.md before considering deployment. PR #10 is ready for your review. Resolve the deployment dependency before treating the corrected app as ready for live quest completion; no merge or live verification is claimed.
+Do not apply the SQL migration simply to run this suite. No live changes were made; inspect the preflight and CORRECTION_REVIEW.md before considering deployment. PR #10 has been approved and merged. Resolve the deployment dependency before treating the corrected app as ready for live quest completion; a merge does not verify the live database.
