@@ -17,7 +17,7 @@ The real completed column was observed as nullable with default false. This conf
 
 Bashir approved PR #10, reran the automated checks, updated the defect reports, and supplied six browser passes across two techniques. The README AI link is fixed and his actual AI history is preserved. PR #10 is merged; PR #9 contains his reviewed documentation and the December 8 reconciliation.
 
-1. Agree on results or deferrals for the twelve blocked browser cases.
+1. Agree on results or deferrals for the four remaining integration cases (BB-06/07/08/17).
 2. Resolve or retain the deployment/integration limitation before claiming live quest completion works.
 3. Keep ST-03 (failed read looks empty) and ST-04 (zero target) open unless a correction is agreed and verified.
 4. Prepare the final quality assessment and shared presentation/demo.
@@ -39,3 +39,5 @@ npm run build
 Use Node 24.22.3 or another supported version from package.json. No live credentials are needed for these tests.
 
 Do not apply the SQL migration simply to run this suite. No live changes were made; inspect the preflight and CORRECTION_REVIEW.md before considering deployment. PR #10 has been approved and merged. Resolve the deployment dependency before treating the corrected app as ready for live quest completion; a merge does not verify the live database.
+
+December 8 follow-up: [eight additional cases](BROWSER_FOLLOWUP.md), seven pass/one fail (ST-03), executed by Codex at Kyle's request. See [requirements alignment](../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../FINAL_QUALITY_ASSESSMENT.md).

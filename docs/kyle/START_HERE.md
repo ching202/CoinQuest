@@ -51,10 +51,12 @@ The test:baseline script retains its earlier name for the 28 ordinary/characteri
 - Once the dashboard is reachable, complete the database preflight, agree on deployment, and test the real app with controlled data. Do not deploy only the frontend or silently repair historical XP.
 - ST-03 (read errors displayed as empty data) and ST-04 (zero savings target) remain open by Kyle's decision; include them in the final quality assessment.
 - Four actual AI-supported activities are documented with real prompts, response use, evidence and Kyle's review decisions. Separate chats are not required.
-- PR #10 is approved and merged. Bashir's six browser passes and documentation have been reviewed; twelve planned cases remain blocked. Presentation/demo remains joint work, and live deployment/verification remains pending.
+- PR #10 is approved and merged. Bashir's six browser passes and documentation have been reviewed; four integration cases remain blocked after the additional follow-up. Presentation/demo remains joint work, and live deployment/verification remains pending.
 
 Kyle's latest confirmation accepts both fixes and leaves ST-03/ST-04 open after the guided comparison. The [manual-review guide](MANUAL_REVIEW_GUIDE.md) remains available as a reference. The [contribution summary](CONTRIBUTION_SUMMARY.md) and [Bashir handoff](BASHIR_HANDOFF.md) distinguish completed technical work from remaining student/team work.
 
 ## Historical November package
 
 The original November ZIP includes source, SQL proposal, tests, and reports, without node_modules, dist, or Git metadata. The patch is based on main commit ae78c7005733e36c0e08c5d921938a7873c3181a; it includes local app corrections as well as testing work. Review it on a clean branch and run git apply --check before applying. It does not modify Bashir's documentation.
+
+December 8 follow-up: [eight additional cases](BROWSER_FOLLOWUP.md), seven pass/one fail (ST-03), executed by Codex at Kyle's request. See [requirements alignment](../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../FINAL_QUALITY_ASSESSMENT.md).

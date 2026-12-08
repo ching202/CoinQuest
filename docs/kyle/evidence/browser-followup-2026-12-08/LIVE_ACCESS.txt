@@ -1,0 +1,7 @@
+December 8, 2026; read-only browser inspection at Kyle's request.
+The user opened https://supabase.com/dashboard/project/wkosszjasogusmogumcj.
+The dashboard showed CoinQuest, status Unhealthy, database connections Unavailable, and a No migrations dashboard label.
+Opening Table Editor did not expose the tables; refreshing it returned ERR_CONNECTION_TIMED_OUT. Browser navigation policy also blocked the generated error-page URL.
+No SQL, migration, grant, policy, row edit, restart or database settings change was performed.
+The dashboard label is not proof that complete_quest is absent; current tables/functions/migration installation could not be verified.
+Live preflight and BB-06/07/08/17 remain blocked. This observation does not identify the cause of the health/network failure.

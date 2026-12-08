@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "executor": "Codex at Kyle’s request",
+  "browser": "ChatGPT in-app browser",
+  "source": "2cc3ad6262a41d4cfd6e621dd381dfe582d28df3 plus read-only harness extension; App.jsx unchanged",
+  "service": "synthetic read-only responses; no live database access",
+  "results": [
+    {
+      "id": "BB-04",
+      "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $0.00 Total Expenses $50.00 Active Goals 0 Available Quests 0 Financial Analytics Net Balance $-50.00 Savings Rate 0% Financial Health 50/100 Transaction Summary 0 income transactions 1 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 90 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Expense fixture 1 Synthetic BB-04 data -$50.00 Savings Goals",
+      "screenshot": "BB-04.jpg"
+    },
+    {
+      "id": "BB-05",
+      "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $0.00 Total Expenses $0.00 Active Goals 0 Available Quests 0 Financial Analytics Net Balance $0.00 Savings Rate 0% Financial Health 50/100 Transaction Summary 0 income transactions 0 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 90 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Savings Goals",
+      "screenshot": "BB-05.jpg"
+    },
+    {
+      "id": "BB-12",
+      "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $0.00 Total Expenses $0.00 Active Goals 1 Available Quests 0 Financial Analytics Net Balance $0.00 Savings Rate 0% Financial Health 50/100 Transaction Summary 0 income transactions 0 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 90 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Savings Goals Browser Savings Goal $99.00 saved of $100.00 99% complete",
+      "screenshot": "BB-12.jpg"
+    },
+    {
+      "id": "BB-13",
+      "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $0.00 Total Expenses $0.00 Active Goals 1 Available Quests 0 Financial Analytics Net Balance $0.00 Savings Rate 0% Financial Health 50/100 Transaction Summary 0 income transactions 0 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 90 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Savings Goals Browser Savings Goal $100.00 saved of $100.00 100% complete",
+      "screenshot": "BB-13.jpg"
+    },
+    {
+      "id": "BB-14",
+      "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $0.00 Total Expenses $0.00 Active Goals 1 Available Quests 0 Financial Analytics Net Balance $0.00 Savings Rate 0% Financial Health 50/100 Transaction Summary 0 income transactions 0 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 90 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Savings Goals Browser Savings Goal $101.00 saved of $100.00 100% complete",
+      "screenshot": "BB-14.jpg"
+    },
+    {
+      "id": "BB-15",
+      "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $0.00 Total Expenses $0.00 Active Goals 0 Available Quests 0 Financial Analytics Net Balance $0.00 Savings Rate 0% Financial Health 50/100 Transaction Summary 0 income transactions 0 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 90 XP Available Quests All quests completed. Completed Quests ✓ Plan a budget Synthetic quest classification fixture 10 XP Earned Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Savings Goals",
+      "screenshot": "BB-15.jpg",
+      "reloadText": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $0.00 Total Expenses $0.00 Active Goals 0 Available Quests 0 Financial Analytics Net Balance $0.00 Savings Rate 0% Financial Health 50/100 Transaction Summary 0 income transactions 0 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 90 XP Available Quests All quests completed. Completed Quests ✓ Plan a budget Synthetic quest classification fixture 10 XP Earned Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Savings Goals"
+    },
+    {
+      "id": "BB-16",
+      "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $0.00 Total Expenses $0.00 Active Goals 0 Available Quests 1 Financial Analytics Net Balance $0.00 Savings Rate 0% Financial Health 50/100 Transaction Summary 0 income transactions 0 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 90 XP Available Quests Plan a budget Synthetic quest classification fixture 10 XP Reward Complete Quest Completed Quests No completed quests yet. Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Savings Goals",
+      "screenshot": "BB-16.jpg"
+    },
+    {
+      "id": "BB-18",
+      "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $0.00 Total Expenses $0.00 Active Goals 0 Available Quests 0 Financial Analytics Net Balance $0.00 Savings Rate 0% Financial Health 50/100 Transaction Summary 0 income transactions 0 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 90 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Savings Goals",
+      "screenshot": "BB-18.jpg"
+    }
+  ]
+}

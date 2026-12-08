@@ -1,12 +1,13 @@
 # CoinQuest — My Test Plan
 
+**December 8 follow-up:** The first-person six-case record below preserves Bashir's own November executions. Codex later ran eight additional cases at Kyle's request: seven pass, one fail. The current team total is **13 passed, 1 failed, 4 blocked**. See [follow-up evidence](../../kyle/BROWSER_FOLLOWUP.md), [requirements checklist](../../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../../FINAL_QUALITY_ASSESSMENT.md). The newer runs are not attributed to Bashir.
+
 **Author:** Bashir Abdulkadir
 **Partner:** Kyle Kitching
 **Course:** AD361 — Application Testing
 **Version:** 3.0
 **Original execution update:** November 28, 2026. **Documentation review:** December 8, 2026
-**Status:** Six browser cases passed; twelve planned cases remain
-blocked. Live integration verification and final team work are pending.
+**Current status:** 13 browser cases passed, 1 failed, 4 blocked; this combines Bashir's six original passes and the separately attributed follow-up. Live integration and final joint work remain pending.
 
 ## 1. My application and baseline
 
@@ -54,9 +55,9 @@ empty data, and failure handling. These are not all completed.
 | --- | --- | --- |
 | Financial analytics | Positive, zero, and negative net balances. | BB-01, BB-02, and BB-03 passed. |
 | Achievement thresholds | XP below, at, and above threshold 100. | BB-09, BB-10, and BB-11 passed with simulated service data. |
-| Quest completion | Rewards, completion records, retries, and failures. | Local automated evidence exists; my browser/live confirmation remains pending. |
-| Savings goals | Progress below, at, and above the target. | Planned browser cases remain blocked. |
-| Empty/error responses | Empty records and failed retrieval. | Planned browser cases remain blocked. |
+| Quest completion | Rewards, completion records, retries, and failures. | Local automated evidence and simulated browser classification checks exist; live saves/persistence remain pending. |
+| Savings goals | Progress below, at, and above the target. | BB-12/13/14 passed in the [December 8 follow-up](../../kyle/BROWSER_FOLLOWUP.md); zero-target ST-04 remains open. |
+| Empty/error responses | Empty records and failed retrieval. | BB-04/05 passed; BB-18 failed the proposed ST-03 visible-error requirement in the December 8 follow-up. |
 | Defect management | Original evidence, corrections, status, and retesting. | Two reports updated; live verification pending. |
 
 I do not include nonexistent login, transaction-entry, or goal-entry forms.
@@ -133,8 +134,9 @@ I executed these six distinct cases:
 I also replayed BB-01 in fixture mode. I count it once rather than treating
 the replay as another distinct case.
 
-My totals are eighteen designed, six executed, six passed, zero failed,
-and twelve blocked.
+My original execution totals were eighteen designed, six executed, six passed, zero failed,
+and twelve then blocked. The current team totals, including the separately attributed
+December 8 follow-up, are thirteen passed, one failed, and four blocked.
 
 Detailed records are in BLACK_BOX_TESTING.md. Screenshots are in
 ../evidence/browser/. The fixture runs demonstrate browser UI behavior
@@ -200,7 +202,7 @@ the December 8 review confirmed the [team AI log](../../kyle/AI_TESTING_LOG.md),
 | Unsupported Node version | Record warnings and use a supported version for subsequent validation. |
 | Dependency vulnerabilities | Preserve the finding for assessment without silently changing the baseline. |
 | Stale or conflicting documents | Keep README, plan, execution report, and defect statuses consistent. |
-| Unexecuted tests are overlooked | Keep twelve cases blocked with their specific reasons and disclose them in the final assessment. |
+| Unexecuted tests are overlooked | Keep four integration cases blocked with their reasons; disclose the BB-18 failure and limits in the assessment. |
 
 ST-03, failed-read feedback, and ST-04, zero-target savings handling,
 remain open according to Kyle's review decisions.
@@ -216,8 +218,7 @@ For each test, I require:
 - A safe environment appropriate to the operation.
 
 These conditions were sufficient for the six recorded browser cases
-within their stated scope. They are not all satisfied for the twelve
-blocked cases or live quest verification.
+within their stated scope. The later follow-up met setup criteria for eight more; four integration cases still lack a verified live environment.
 
 ## 8. My exit criteria and current status
 
@@ -280,5 +281,5 @@ and the optional BB-01 replay used the same fixture mode.
 
 I cannot conclude that the live application is fully ready from these
 results. The SQL migration dependency, live integration verification,
-twelve blocked cases, open findings, and remaining shared deliverables
+four remaining integration blockers, the recorded BB-18 failure, open findings, and remaining shared deliverables
 are explicitly retained for the final project assessment.

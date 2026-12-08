@@ -6,7 +6,7 @@
 
 **Original design baseline:** Supplied CoinQuest-main.zip; see TEST_PLAN.md for source identity.
 
-**Current record:** Six distinct browser cases have recorded observations and passed: BB-01, BB-02, BB-03, BB-09, BB-10, and BB-11. Twelve planned cases remain blocked. The five new cases were executed through the local simulated-service fixture page, not the live database.
+**Bashir's November record:** Six distinct browser cases passed: BB-01, BB-02, BB-03, BB-09, BB-10, BB-11; twelve were blocked. Five new cases used the simulated-service page. **Current combined status (December 8):** Codex executed eight additional cases at Kyle's request; totals are **13 passed, 1 failed, 4 blocked** across 18 planned cases. See [follow-up evidence and attribution](../../kyle/BROWSER_FOLLOWUP.md).
 
 ## My execution status
 
@@ -14,7 +14,7 @@ I first observed BB-01 using the ordinary local application and supplied dashboa
 
 I also supplied an optional BB-01 fixture replay. I count BB-01 once, not twice. Three executed cases use equivalence partitioning and three use boundary value analysis. The screenshots establish actual browser rendering with the stated data, not just successful fixture verification or component-test output.
 
-The fixture mode imports Kyle's unchanged corrected App.jsx at 6582a3b and replaces its service with read-only synthetic responses. I disclose this isolation explicitly. It does not verify Supabase connectivity, permissions, deployment, persistence, concurrency, or corrected quest completion. Twelve other planned cases remain blocked with their specific reasons.
+The fixture mode imports Kyle's unchanged corrected App.jsx at 6582a3b and replaces its service with read-only synthetic responses. I disclose this isolation explicitly. It does not verify Supabase connectivity, permissions, deployment, persistence, concurrency, or corrected quest completion. Twelve other cases were blocked at that time; their current follow-up dispositions are recorded below.
 
 The original four AI-executed source diagnostics are preserved separately. They do not add to my browser case count.
 
@@ -127,9 +127,9 @@ For each fixture execution, I selected the named case and let the page reload/re
 - **Test data:** Income none; expense 50.
 - **Steps:** I load the prepared data and inspect savings rate and net balance.
 - **Expected result:** Income $0.00; expense $50.00; net $-50.00; savings rate 0% under the proposed zero-income rule; no NaN/Infinity.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — the required controlled dataset has not yet been prepared and verified for this browser case.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Actual result (December 8 follow-up):** Income $0.00, expenses $50.00, net $-50.00, savings rate 0%.
+- **Status:** Pass.
+- **Execution attribution:** Codex at Kyle's request, December 8; real corrected App with simulated read-only service. This is not a new personal execution by Bashir. [Setup, screenshot and limits](../../kyle/BROWSER_FOLLOWUP.md).
 
 ### BB-05 — Empty transactions
 
@@ -137,9 +137,9 @@ For each fixture execution, I selected the named case and let the page reload/re
 - **Test data:** transactions is an empty list.
 - **Steps:** I load a successful empty response and read totals/counts.
 - **Expected result:** Income, expenses, and net are $0.00; rate 0%; both transaction counts are zero.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — the required controlled dataset has not yet been prepared and verified for this browser case.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Actual result (December 8 follow-up):** All totals $0.00, rate 0%, income/expense counts both 0.
+- **Status:** Pass.
+- **Execution attribution:** Codex at Kyle's request, December 8; real corrected App with simulated read-only service. This is not a new personal execution by Bashir. [Setup, screenshot and limits](../../kyle/BROWSER_FOLLOWUP.md).
 
 ### BB-06 — Below first level boundary
 
@@ -222,9 +222,9 @@ For each fixture execution, I selected the named case and let the page reload/re
 - **Test data:** Goal current_amount 99; target_amount 100.
 - **Steps:** I load the data and inspect the goal amounts/progress.
 - **Expected result:** Saved $99.00 of $100.00; 99% complete.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — the required controlled dataset has not yet been prepared and verified for this browser case.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Actual result (December 8 follow-up):** Saved $99.00 of $100.00; 99% complete.
+- **Status:** Pass.
+- **Execution attribution:** Codex at Kyle's request, December 8; real corrected App with simulated read-only service. This is not a new personal execution by Bashir. [Setup, screenshot and limits](../../kyle/BROWSER_FOLLOWUP.md).
 
 ### BB-13 — At savings target
 
@@ -232,9 +232,9 @@ For each fixture execution, I selected the named case and let the page reload/re
 - **Test data:** Goal current_amount 100; target_amount 100.
 - **Steps:** I load the data and inspect the goal amounts/progress.
 - **Expected result:** Saved $100.00 of $100.00; 100% complete.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — the required controlled dataset has not yet been prepared and verified for this browser case.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Actual result (December 8 follow-up):** Saved $100.00 of $100.00; 100% complete.
+- **Status:** Pass.
+- **Execution attribution:** Codex at Kyle's request, December 8; real corrected App with simulated read-only service. This is not a new personal execution by Bashir. [Setup, screenshot and limits](../../kyle/BROWSER_FOLLOWUP.md).
 
 ### BB-14 — Above savings target
 
@@ -242,9 +242,9 @@ For each fixture execution, I selected the named case and let the page reload/re
 - **Test data:** Goal current_amount 101; target_amount 100.
 - **Steps:** I load the data and inspect the goal amounts/progress.
 - **Expected result:** Saved $101.00 of $100.00; progress capped at 100% under the proposed cap rule.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — the required controlled dataset has not yet been prepared and verified for this browser case.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Actual result (December 8 follow-up):** Saved $101.00 of $100.00; 100% complete.
+- **Status:** Pass.
+- **Execution attribution:** Codex at Kyle's request, December 8; real corrected App with simulated read-only service. This is not a new personal execution by Bashir. [Setup, screenshot and limits](../../kyle/BROWSER_FOLLOWUP.md).
 
 ### BB-15 — Completed quest
 
@@ -252,19 +252,19 @@ For each fixture execution, I selected the named case and let the page reload/re
 - **Test data:** Profile p1; quest q1; matching user_quests row completed=true.
 - **Steps:** I load the data, inspect both quest lists, and reload.
 - **Expected result:** Quest appears only in Completed Quests; no new reward is given by reloading.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — controlled quest/profile fixtures and approved integration setup are not yet confirmed. The corrected quest action requires its database RPC/migration.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Actual result (December 8 follow-up):** Only completed card; no Complete Quest button; XP 90 before and after reload. Fixture resets on reload; this is not a persistence test.
+- **Status:** Pass.
+- **Execution attribution:** Codex at Kyle's request, December 8; real corrected App with simulated read-only service. This is not a new personal execution by Bashir. [Setup, screenshot and limits](../../kyle/BROWSER_FOLLOWUP.md).
 
 ### BB-16 — Incomplete quest record
 
 - **Technique:** Equivalence partitioning; state transition.
 - **Test data:** Profile p1; quest q1; matching user_quests row completed=false.
 - **Steps:** I load the data and inspect Available Quests and Completed Quests.
-- **Expected result:** An incomplete completed=false record leaves q1 available rather than completed. Kyle reports the column is nullable with default false, supporting this test state; my browser confirmation remains pending.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — controlled quest/profile fixtures and approved integration setup are not yet confirmed. The corrected quest action requires its database RPC/migration.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Expected result:** An incomplete completed=false record leaves q1 available rather than completed. Kyle previously observed a nullable column with default false, supporting this test state. The follow-up confirms the display using synthetic data; live completion/reuse remains pending.
+- **Actual result (December 8 follow-up):** Available count 1; Plan a budget has Complete Quest button; no completed card. No click or save attempted.
+- **Status:** Pass.
+- **Execution attribution:** Codex at Kyle's request, December 8; real corrected App with simulated read-only service. This is not a new personal execution by Bashir. [Setup, screenshot and limits](../../kyle/BROWSER_FOLLOWUP.md).
 
 ### BB-17 — Quest completion fails without retaining a reward
 
@@ -282,9 +282,9 @@ For each fixture execution, I selected the named case and let the page reload/re
 - **Test data:** Return a controlled error for transactions retrieval; other reads succeed.
 - **Steps:** I load the dashboard and inspect the financial section and error feedback.
 - **Expected result:** Failed retrieval is distinguishable from a true $0 balance; proposed error-feedback requirement needs Kyle’s agreement.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — a controlled browser request-failure scenario has not yet been prepared.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Actual result (December 8 follow-up):** The app shows the same $0 totals and empty transaction UI as BB-05. Error appears only in the developer console; no visible app error.
+- **Status:** Fail against the proposed ST-03 visible-error requirement.
+- **Execution attribution:** Codex at Kyle's request, December 8; real corrected App with simulated read-only service. This is not a new personal execution by Bashir. [Setup, screenshot and limits](../../kyle/BROWSER_FOLLOWUP.md).
 
 ## 4. My results and links to findings
 
@@ -295,13 +295,13 @@ For each fixture execution, I selected the named case and let the page reload/re
 | SV-03, simulated source logic | Failed transaction read produces empty transaction state and zero calculations. | BB-18 / additional review concern, not a third confirmed defect report |
 | SV-04, original simulated source logic | 1000 income and 250 expenses produce 750 net and 75% savings rate. | Historical arithmetic diagnostic; different data from executed BB-01. |
 
-**My black-box execution totals:** 18 specified; 6 distinct cases executed in a browser; 6 passed; 0 failed; 12 blocked.
+**Bashir's historical totals:** 18 specified; 6 personally observed passes; 12 then blocked. **Combined current totals:** 14 distinct cases executed, 13 passed, 1 failed, 4 blocked (BB-06/07/08/17). The eight additional executions are attributed to Codex at Kyle's request.
 
 | Technique | Recorded browser execution |
 | --- | --- |
 | Equivalence partitioning | BB-01, BB-02, BB-03 passed: positive, zero, and negative net balance. |
 | Boundary value analysis | BB-09, BB-10, BB-11 passed: XP 99, 100, and 101 around threshold 100. |
-| Additional state-transition/error checks | No cases executed yet. |
+| December 8 follow-up | BB-04/05/12/13/14/15/16 passed; BB-18 failed the proposed visible-error requirement; executed by Codex at Kyle's request. |
 
 Every newly passed case has its own active-case screenshot. The optional BB-01 replay is not counted as a seventh case. My original ordinary-page data-service identification remains incomplete; the fixture mode is known to be simulated. Kyle’s automated results are separate.
 
@@ -317,7 +317,7 @@ Kyle has proposed corrections in PR #10, and my local automated rerun passed. Br
 
 The reports, screenshots and harness are already committed to PR #9. The December 8 review checked the case counts, links, source identity and screenshot hashes and independently replayed the six fixture cases; see [review verification](../../reviews/2026-12-08-pr9-review.md).
 
-1. Agree on which of the twelve blocked cases to execute next; retain an explicit reason for any deferral.
+1. Agree on the four remaining integration cases (BB-06/07/08/17); retain the documented access blocker or record actual execution.
 2. Keep CQ-D001/CQ-D002 browser/live confirmation separate from the six financial/achievement cases. Corrected quest persistence depends on the database migration and appropriate integration verification.
 3. Include blocked cases, ST-03/ST-04 and integration limitations in the final quality assessment.
 4. Prepare the shared presentation and demonstration with Kyle.
