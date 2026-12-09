@@ -227,3 +227,7 @@ My separate black-box record now contains six browser passes across two techniqu
 
 Neither defect is marked closed, and I am not claiming that the SQL
 migration has been deployed or that live integration has passed.
+
+## December 8 browser follow-up
+
+Codex at Kyle's request confirmed BB-16's false-row availability using the real corrected App with synthetic responses. This supports CQ-D002's display correction; no live save or row reuse was tested. BB-18 failed the proposed visible-error requirement and strengthens the still-open ST-03 finding. Overall browser totals are 13 passed, 1 failed, 4 blocked. The two defect statuses remain locally corrected and retested, with live confirmation pending. See [follow-up evidence](../../kyle/BROWSER_FOLLOWUP.md).

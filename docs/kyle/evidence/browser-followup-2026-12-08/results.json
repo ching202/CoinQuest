@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-08",
+  "source": "2cc3ad6262a41d4cfd6e621dd381dfe582d28df3 plus harness-only changes",
+  "appSha256": "29460de0075467c06ef6316af0cbbb2a798ff6edce293815785afac10c17942a",
+  "browser": "ChatGPT in-app browser",
+  "node": "24.22.3",
+  "executor": "Codex at Kyle’s request",
+  "counts": {
+    "additionalExecuted": 8,
+    "additionalPassed": 7,
+    "additionalFailed": 1,
+    "totalPlanned": 18,
+    "totalExecuted": 14,
+    "totalPassed": 13,
+    "totalFailed": 1,
+    "totalBlocked": 4
+  },
+  "blocked": [
+    "BB-06",
+    "BB-07",
+    "BB-08",
+    "BB-17"
+  ],
+  "cases": [
+    {
+      "id": "BB-04",
+      "technique": "Equivalence partitioning",
+      "input": "No income; expense 50",
+      "expected": "Income 0, expense 50, net -50, savings rate 0%; no NaN/Infinity",
+      "actual": "Income $0.00, expenses $50.00, net $-50.00, savings rate 0%.",
+      "status": "Pass",
+      "executor": "Codex at Kyle’s request",
+      "service": "simulated read-only",
+      "screenshot": "BB-04.jpg"
+    },
+    {
+      "id": "BB-05",
+      "technique": "Equivalence partitioning",
+      "input": "Successful empty transaction list",
+      "expected": "All financial totals 0; savings rate 0%; both counts 0",
+      "actual": "All totals $0.00, rate 0%, income/expense counts both 0.",
+      "status": "Pass",
+      "executor": "Codex at Kyle’s request",
+      "service": "simulated read-only",
+      "screenshot": "BB-05.jpg"
+    },
+    {
+      "id": "BB-12",
+      "technique": "Boundary value analysis",
+      "input": "Savings 99, target 100",
+      "expected": "Saved 99 of 100; 99%",
+      "actual": "Saved $99.00 of $100.00; 99% complete.",
+      "status": "Pass",
+      "executor": "Codex at Kyle’s request",
+      "service": "simulated read-only",
+      "screenshot": "BB-12.jpg"
+    },
+    {
+      "id": "BB-13",
+      "technique": "Boundary value analysis",
+      "input": "Savings 100, target 100",
+      "expected": "Saved 100 of 100; 100%",
+      "actual": "Saved $100.00 of $100.00; 100% complete.",
+      "status": "Pass",
+      "executor": "Codex at Kyle’s request",
+      "service": "simulated read-only",
+      "screenshot": "BB-13.jpg"
+    },
+    {
+      "id": "BB-14",
+      "technique": "Boundary value analysis",
+      "input": "Savings 101, target 100",
+      "expected": "Saved 101 of 100; progress capped at 100%",
+      "actual": "Saved $101.00 of $100.00; 100% complete.",
+      "status": "Pass",
+      "executor": "Codex at Kyle’s request",
+      "service": "simulated read-only",
+      "screenshot": "BB-14.jpg"
+    },
+    {
+      "id": "BB-15",
+      "technique": "Equivalence partitioning / state transition",
+      "input": "Profile XP 90; matching true completion",
+      "expected": "Completed card only; no completion button; reload does not change XP",
+      "actual": "Only completed card; no Complete Quest button; XP 90 before and after reload. Fixture resets on reload; this is not a persistence test.",
+      "status": "Pass",
+      "executor": "Codex at Kyle’s request",
+      "service": "simulated read-only",
+      "screenshot": "BB-15.jpg"
+    },
+    {
+      "id": "BB-16",
+      "technique": "Equivalence partitioning",
+      "input": "Profile XP 90; matching false completion",
+      "expected": "Available card and completion button; no completed card",
+      "actual": "Available count 1; Plan a budget has Complete Quest button; no completed card. No click or save attempted.",
+      "status": "Pass",
+      "executor": "Codex at Kyle’s request",
+      "service": "simulated read-only",
+      "screenshot": "BB-16.jpg"
+    },
+    {
+      "id": "BB-18",
+      "technique": "Equivalence partitioning / error handling",
+      "input": "Only transactions returns data:null and a controlled error",
+      "expected": "Proposed ST-03 requirement: visible unavailable/error state distinct from a successful empty response",
+      "actual": "The app shows the same $0 totals and empty transaction UI as BB-05. Error appears only in the developer console; no visible app error.",
+      "status": "Fail",
+      "executor": "Codex at Kyle’s request",
+      "service": "simulated read-only",
+      "screenshot": "BB-18.jpg"
+    }
+  ],
+  "hashes": {
+    "BB-04.jpg": "425a9e9ca5b845269301de2917e8d71fb709074719c5c6851d9e003c6fc25483",
+    "BB-04.txt": "4a03143eff8e6d0c5b6385acdfb5c5e0b50fb94f62345735d808d624e5040187",
+    "BB-05.jpg": "9058e95ba5a73f54dbd6339918fa092a5b449eb051ea9dbb0a29c29be90d3ddb",
+    "BB-05.txt": "aeff6ed07f311f8d9e47611fa3897d49a81ba215ae7f880ce73d7ce5a73d9c92",
+    "BB-12.jpg": "b3f0d164a8bd09dab2bb592901170b2e613deb1b50d9e16c0d045e2506d6b85b",
+    "BB-12.txt": "f190f2759099be66db6883cd76319d1da17a28c6f8390c5663f72f069137e6ef",
+    "BB-13.jpg": "4d5e55d9a6ad2cd20294655fee22abb002159e1afbde93a1ba3ffecb73553d66",
+    "BB-13.txt": "d1f9750996cd94fc0007e6ad842c6c48d717b96c32b4e6f27781e792819c636d",
+    "BB-14.jpg": "fcf251a669f1dce6136d12efa2a9e50c4aca92e0f0ba137fde61b046c7d745fd",
+    "BB-14.txt": "b01485861782aefa852727c7be64c06255176c16dbab60da499f49b20e8f54ef",
+    "BB-15-reload.jpg": "7d5da37ca4301055b361a079b15918a4574569c714a0bb41da844f009eb4b3e4",
+    "BB-15.jpg": "7d5da37ca4301055b361a079b15918a4574569c714a0bb41da844f009eb4b3e4",
+    "BB-15.txt": "0ee56ef9db470d791bc3f9deeac4eb62b0c39db5abec30a43ea2479a5655e80b",
+    "BB-16.jpg": "e3c9df77bf91599225133801ce7365d97c3e41ea051b076045eb502889a4d588",
+    "BB-16.txt": "bde41ef57064b1487ff3e708ad4dbeb3ffd393cca04f198d349a50b10a1e1aca",
+    "BB-18-console.json": "626c44bd2acfa625a77128acf0d213853207351a7922a8a3c7d97f23e108fcbe",
+    "BB-18.jpg": "0da629e8cecb2e7c6ea1028b15dabd5f988bd27ebe78c5d382111a6e4ceae682",
+    "BB-18.txt": "aeff6ed07f311f8d9e47611fa3897d49a81ba215ae7f880ce73d7ce5a73d9c92",
+    "browser-observations.json": "a71dbf25c8e8263384df54aabb6c7df5c48e685b3544726aebfae870954e3999",
+    "original-six-replay.json": "f742eaec932b1fa9c7cf8b771a1a5cebf6bacee41c9e41149d5580334578a105"
+  }
+}

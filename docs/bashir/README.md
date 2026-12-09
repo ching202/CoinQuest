@@ -1,5 +1,7 @@
 # CoinQuest — My Final Project Sections
 
+**December 8 follow-up:** The first-person six-case record below preserves Bashir's own November executions. Codex later ran eight additional cases at Kyle's request: seven pass, one fail. The current team total is **13 passed, 1 failed, 4 blocked**. See [follow-up evidence](../kyle/BROWSER_FOLLOWUP.md), [requirements checklist](../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../FINAL_QUALITY_ASSESSMENT.md). The newer runs are not attributed to Bashir.
+
 **Bashir Abdulkadir | Partner: Kyle Kitching | AD361**
 
 My assigned sections are test planning, black-box testing, and defect
@@ -46,7 +48,7 @@ BB-09, BB-10, and BB-11 used boundary value analysis.
 
 The five new cases and optional BB-01 replay used a simulated
 read-only service around the unchanged corrected App.jsx at 6582a3b. BB-01 is counted
-once. Twelve planned cases remain blocked.
+once. Twelve cases were blocked in my November record; four remain blocked after the separately attributed follow-up.
 
 I included screenshots, execution records, and the reproducible
 fixture setup in commit 4e41de6, pushed to PR #9. These browser
@@ -68,9 +70,9 @@ remain open.
 
 ## My remaining work
 
-The six-case minimum is documented: six browser cases passed and twelve remain blocked. My README link, test plan, contribution record and team AI links were reconciled in the December 8 review; see [current shared status](../PROJECT_STATUS.md).
+Bashir's six-case minimum is documented. The combined follow-up totals are 13 pass, 1 fail, 4 blocked. My README link, test plan, contribution record and team AI links were reconciled in the December 8 review; see [current shared status](../PROJECT_STATUS.md).
 
-1. Agree with Kyle on priority cases and record results or explicit deferrals for the twelve blocked cases.
+1. Agree with Kyle on priority cases and record results or explicit deferrals for the four remaining integration cases.
 2. Complete browser/live confirmation of corrected quest behavior if an appropriate integration environment is available; otherwise retain the limitation.
 3. Keep CQ-D001/CQ-D002 locally corrected and retested, with live verification pending; ST-03/ST-04 remain open.
 4. Prepare and deliver the shared presentation and demonstration, then check the final submission.

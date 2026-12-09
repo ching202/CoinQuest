@@ -1,5 +1,7 @@
 # Partner Contribution Summary
 
+**December 8 follow-up:** The first-person six-case record below preserves Bashir's own November executions. Codex later ran eight additional cases at Kyle's request: seven pass, one fail. The current team total is **13 passed, 1 failed, 4 blocked**. See [follow-up evidence](../../kyle/BROWSER_FOLLOWUP.md), [requirements checklist](../../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../../FINAL_QUALITY_ASSESSMENT.md). The newer runs are not attributed to Bashir.
+
 **Project:** CoinQuest — AD361 Final Project
 **Partners:** Bashir Abdulkadir and Kyle Kitching
 **Execution record:** November 28, 2026. **Documentation reconciliation:** December 8, 2026

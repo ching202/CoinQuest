@@ -5,7 +5,7 @@ Working record for the final project; presentation work is deferred until both p
 | Area | Lead | Current evidence/status |
 | --- | --- | --- |
 | Test planning | Bashir3355 | Plan reviewed in [PR #9](https://github.com/ching202/CoinQuest/pull/9); required planning categories present |
-| Black-box testing | Bashir3355 | 18 designed cases; six distinct browser passes across EP/BVA with screenshots; twelve blocked; simulated-service scope disclosed |
+| Black-box testing | Bashir3355 | 18 designed cases; Bashir's six passes preserved; Codex follow-up at Kyle's request adds seven passes/one failure; combined 13 passed, 1 failed, 4 blocked |
 | Defect documentation | Bashir3355 | CQ-D001/CQ-D002 updated with original failures and local retest evidence; browser/live quest confirmation pending |
 | Static testing | Kyle / ching202 | Guided App.jsx comparison, four findings and successful ESLint; Kyle accepted two fixes and retained ST-03/ST-04 as open |
 | White-box testing | Kyle / ching202 | Real-component test suite, original 28 pass/2 fail, corrected 37 pass, coverage; code/tests prepared and executed with AI assistance |
@@ -25,9 +25,11 @@ The assistant wrote the proposed implementation, tests and documents and execute
 Bashir approved PR #10 and updated his defect records. The December 8 review verified his six browser cases, AI links and contribution record, and reran 37 component/18 local SQL cases, lint and build successfully. This later verification and documentation cleanup were performed by Codex at Kyle's request; Bashir's own earlier execution remains separately attributed.
 
 1. Agree on remaining case execution or explicit deferrals and resolve or retain the live integration limitation.
-2. Prepare the final quality assessment, presentation and demonstration together.
+2. Review the draft final quality assessment, then prepare the presentation and demonstration together.
 3. Check final submission links and submit by the assignment deadline.
 
 See [current shared status](../PROJECT_STATUS.md), [the review record](../reviews/2026-12-08-pr9-review.md) and [Bashir's detailed contribution record](../bashir/docs/CONTRIBUTIONS.md).
 
 Bashir retains ownership of black-box execution and defect records. A passing component test is not a substitute for his browser case results. ST-03 and ST-04 remain open by Kyle's decision.
+
+December 8 follow-up: [eight additional cases](BROWSER_FOLLOWUP.md), seven pass/one fail (ST-03), executed by Codex at Kyle's request. See [requirements alignment](../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../FINAL_QUALITY_ASSESSMENT.md).

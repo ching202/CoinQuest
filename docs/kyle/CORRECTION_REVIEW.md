@@ -61,3 +61,7 @@ Kyle accepted both fixes and chose to leave ST-03/ST-04 open; see [REVIEW_DECISI
 - [PGlite getting started](https://pglite.dev/docs/) and [API](https://pglite.dev/docs/api): in-memory SQL execution; single-connection limitation.
 
 These references informed the design. Saved test outputs establish the local results.
+
+## December 8 access update
+
+Kyle opened the project for inspection. Its dashboard reported Unhealthy and Table Editor timed out. Current tables/functions and migration installation remain unverified; no SQL was run. [Recorded access limitation](evidence/browser-followup-2026-12-08/LIVE_ACCESS.txt). BB-16 now confirms classification in a simulated browser, while live completion/persistence/rollback remains pending.

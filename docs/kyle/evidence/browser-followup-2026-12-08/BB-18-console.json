@@ -1,0 +1,8 @@
+[
+  {
+    "level": "error",
+    "message": "Transactions error: Object",
+    "timestamp": "2026-12-08T20:12:41.866Z",
+    "url": "http://127.0.0.1:5180/@vite/client"
+  }
+]

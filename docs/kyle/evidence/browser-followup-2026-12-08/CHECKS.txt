@@ -1,0 +1,8 @@
+December 8, 2026. Node 24.22.3. Executed by Codex at Kyle's request.
+node docs/bashir/browser-harness/verify.mjs: exit 0; 14 datasets, immutable reads, isolated errors and disabled writes verified.
+node --check docs/bashir/browser-harness/mock-client.mjs: exit 0.
+node node_modules/eslint/bin/eslint.js . (frontend, with copied browser-tests): exit 0.
+The eight new browser cases were actually executed through the in-app browser, with saved screenshots and app-only text observations.
+Original six fixture cases replayed successfully after the harness extension; replay does not add new distinct cases.
+Saved observations were checked against the original test-plan expectations. Seven cases pass; BB-18 fails the proposed visible-error requirement and is recorded as a failure.
+App, SQL, dependencies and the 37-component/18-SQL suites were not changed; their prior passing December 8 runs remain in docs/reviews/evidence/2026-12-08. No redundant full-suite rerun is claimed.

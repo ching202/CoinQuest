@@ -1,5 +1,7 @@
 # My Browser Execution Update
 
+**December 8 follow-up:** The first-person six-case record below preserves Bashir's own November executions. Codex later ran eight additional cases at Kyle's request: seven pass, one fail. The current team total is **13 passed, 1 failed, 4 blocked**. See [follow-up evidence](../../kyle/BROWSER_FOLLOWUP.md), [requirements checklist](../../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../../FINAL_QUALITY_ASSESSMENT.md). The newer runs are not attributed to Bashir.
+
 **Bashir Abdulkadir — November 28, 2026**
 
 I have recorded six distinct browser cases with expected/actual results and screenshots. My original BB-01 used the ordinary page; the later BB-01 replay and five new cases used a clearly labeled simulated read-only service around Kyle's unchanged corrected App.jsx at 6582a3b. I count BB-01 once.

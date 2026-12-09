@@ -64,7 +64,7 @@ Line numbers refer to the archived original baseline file. Inspect the linked co
 - **Recommendation:** Track read failures separately and display an unavailable/retry message. Preserve the distinction between a successful empty response and an error.
 - **Related investigation:** Bashir's BB-18 / SV-03; let Bashir decide whether to create another defect report.
 - **Confirmation design:** Compare a successful empty transaction response with an error response and check that the UI distinguishes them after correction.
-- **Final status for this review:** Open by Kyle's explicit decision. No correction applied; visible-error requirement needs team agreement. A passing characterization test of the current fallback does not close this finding.
+- **Final status for this review:** Open by Kyle's explicit decision. BB-18 now reproduces the missing visible error in the browser with a controlled transaction-read failure and fails the proposed requirement; see [follow-up](BROWSER_FOLLOWUP.md). No correction applied; final error-display behavior remains for team agreement. Passing characterization tests do not close this finding.
 
 ### ST-04: Savings progress has no guard for a zero target
 

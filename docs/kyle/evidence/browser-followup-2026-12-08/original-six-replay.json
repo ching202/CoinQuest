@@ -1,0 +1,26 @@
+[
+  {
+    "id": "BB-01",
+    "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $150.00 Total Expenses $20.00 Active Goals 0 Available Quests 0 Financial Analytics Net Balance $130.00 Savings Rate 87% Financial Health 90/100 Transaction Summary 1 income transactions 2 expense transactions User Profiles Browser Test Student student@example.test Level 7 • 670 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements ★ Browser Test Badge 100 XP Required Unlocked Transactions Expense fixture 2 Synthetic BB-01 data -$12.50 Income fixture 1 Synthetic BB-01 data +$150.00 Expense fixture 1 Synthetic BB-01 data -$7.50 Savings Goals"
+  },
+  {
+    "id": "BB-02",
+    "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $500.00 Total Expenses $500.00 Active Goals 0 Available Quests 0 Financial Analytics Net Balance $0.00 Savings Rate 0% Financial Health 50/100 Transaction Summary 1 income transactions 1 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 99 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Income fixture 1 Synthetic BB-02 data +$500.00 Expense fixture 1 Synthetic BB-02 data -$500.00 Savings Goals"
+  },
+  {
+    "id": "BB-03",
+    "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $100.00 Total Expenses $150.00 Active Goals 0 Available Quests 0 Financial Analytics Net Balance $-50.00 Savings Rate -50% Financial Health 50/100 Transaction Summary 1 income transactions 1 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 99 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Income fixture 1 Synthetic BB-03 data +$100.00 Expense fixture 1 Synthetic BB-03 data -$150.00 Savings Goals"
+  },
+  {
+    "id": "BB-09",
+    "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $150.00 Total Expenses $20.00 Active Goals 0 Available Quests 0 Financial Analytics Net Balance $130.00 Savings Rate 87% Financial Health 90/100 Transaction Summary 1 income transactions 1 expense transactions User Profiles Browser Test Student student@example.test Level 1 • 99 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements 🔒 Browser Test Badge 100 XP Required Locked Transactions Income fixture 1 Synthetic BB-09 data +$150.00 Expense fixture 1 Synthetic BB-09 data -$20.00 Savings Goals"
+  },
+  {
+    "id": "BB-10",
+    "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $150.00 Total Expenses $20.00 Active Goals 0 Available Quests 0 Financial Analytics Net Balance $130.00 Savings Rate 87% Financial Health 90/100 Transaction Summary 1 income transactions 1 expense transactions User Profiles Browser Test Student student@example.test Level 2 • 100 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements ★ Browser Test Badge 100 XP Required Unlocked Transactions Income fixture 1 Synthetic BB-10 data +$150.00 Expense fixture 1 Synthetic BB-10 data -$20.00 Savings Goals"
+  },
+  {
+    "id": "BB-11",
+    "text": "COINQUEST DASHBOARD Turn student budgeting into a game. CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits. Total Income $150.00 Total Expenses $20.00 Active Goals 0 Available Quests 0 Financial Analytics Net Balance $130.00 Savings Rate 87% Financial Health 90/100 Transaction Summary 1 income transactions 1 expense transactions User Profiles Browser Test Student student@example.test Level 2 • 101 XP Available Quests All quests completed. Completed Quests No completed quests yet. Achievements ★ Browser Test Badge 100 XP Required Unlocked Transactions Income fixture 1 Synthetic BB-11 data +$150.00 Expense fixture 1 Synthetic BB-11 data -$20.00 Savings Goals"
+  }
+]
