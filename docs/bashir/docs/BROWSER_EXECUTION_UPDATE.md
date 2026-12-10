@@ -1,6 +1,8 @@
 # My Browser Execution Update
 
-**December 8 follow-up:** The first-person six-case record below preserves Bashir's own November executions. Codex later ran eight additional cases at Kyle's request: seven pass, one fail. The current team total is **13 passed, 1 failed, 4 blocked**. See [follow-up evidence](../../kyle/BROWSER_FOLLOWUP.md), [requirements checklist](../../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../../FINAL_QUALITY_ASSESSMENT.md). The newer runs are not attributed to Bashir.
+**Latest team update (December 9):** Four real local Supabase browser cases now pass, giving **17 passed, 1 failed, 0 blocked** across the recorded environments. Codex executed these at Kyle's request; they are not Bashir's personal reruns. Hosted verification remains pending. [Evidence and limits](../../kyle/LOCAL_INTEGRATION.md).
+
+**December 8 follow-up:** The first-person six-case record below preserves Bashir's own November executions. Codex later ran eight additional cases at Kyle's request: seven pass, one fail. The team total at that point was **13 passed, 1 failed, 4 blocked**. See [follow-up evidence](../../kyle/BROWSER_FOLLOWUP.md), [requirements checklist](../../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../../FINAL_QUALITY_ASSESSMENT.md). The newer runs are not attributed to Bashir.
 
 **Bashir Abdulkadir — November 28, 2026**
 

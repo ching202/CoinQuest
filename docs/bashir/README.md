@@ -1,6 +1,8 @@
 # CoinQuest — My Final Project Sections
 
-**December 8 follow-up:** The first-person six-case record below preserves Bashir's own November executions. Codex later ran eight additional cases at Kyle's request: seven pass, one fail. The current team total is **13 passed, 1 failed, 4 blocked**. See [follow-up evidence](../kyle/BROWSER_FOLLOWUP.md), [requirements checklist](../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../FINAL_QUALITY_ASSESSMENT.md). The newer runs are not attributed to Bashir.
+**Latest team update (December 9):** Four real local Supabase browser cases now pass, giving **17 passed, 1 failed, 0 blocked** across the recorded environments. Codex executed these at Kyle's request; they are not Bashir's personal reruns. Hosted verification remains pending. [Evidence and limits](../kyle/LOCAL_INTEGRATION.md).
+
+**December 8 follow-up:** The first-person six-case record below preserves Bashir's own November executions. Codex later ran eight additional cases at Kyle's request: seven pass, one fail. The team total at that point was **13 passed, 1 failed, 4 blocked**. See [follow-up evidence](../kyle/BROWSER_FOLLOWUP.md), [requirements checklist](../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../FINAL_QUALITY_ASSESSMENT.md). The newer runs are not attributed to Bashir.
 
 **Latest personal rerun:** [PR #12 record](docs/PERSONAL_RERUN.md) reports my repeats of all 14 available browser cases and the automated suites on three snapshots. PRs #11/#12 are merged. See the [independent December 9 audit](../reviews/2026-12-09-final-audit.md). Earlier execution records below remain historical.
 
@@ -50,7 +52,7 @@ BB-09, BB-10, and BB-11 used boundary value analysis.
 
 The five new cases and optional BB-01 replay used a simulated
 read-only service around the unchanged corrected App.jsx at 6582a3b. BB-01 is counted
-once. Twelve cases were blocked in my November record; four remain blocked after the separately attributed follow-up.
+once. Twelve cases were blocked in my November record; four remained blocked after the December 8 follow-up and passed in the later local integration run.
 
 I included screenshots, execution records, and the reproducible
 fixture setup in commit 4e41de6, pushed to PR #9. These browser
@@ -60,22 +62,20 @@ results do not establish live Supabase integration.
 Kyle proposed corrections for CQ-D001 and CQ-D002 in PR #10.
 My local automated rerun passed.
 
-Both defects are locally corrected and retested, with browser
-confirmation and live integration verification pending. I have
+Both defects now have real local integration confirmations in the latest team update; hosted verification remains pending. I have
 preserved the original failure evidence and have not closed the reports.
 
-According to Kyle's handoff, the SQL migration has not been deployed
-to Supabase, and the corrected frontend depends on it.
+The SQL migration is installed locally. It has not been deployed to the hosted Supabase project.
 
 ST-03, failed-read feedback, and ST-04, zero-target savings handling,
 remain open.
 
 ## My remaining work
 
-Bashir's six-case minimum is documented. The combined follow-up totals are 13 pass, 1 fail, 4 blocked. My README link, test plan, contribution record and team AI links were reconciled in the December 8 review; see [current shared status](../PROJECT_STATUS.md).
+Bashir's six-case minimum is documented. The current combined totals are 17 pass, 1 fail, 0 blocked across the disclosed environments. My README link, test plan, contribution record and team AI links were reconciled in the December 8 review; see [current shared status](../PROJECT_STATUS.md).
 
-1. Agree with Kyle on priority cases and record results or explicit deferrals for the four remaining integration cases.
-2. Complete browser/live confirmation of corrected quest behavior if an appropriate integration environment is available; otherwise retain the limitation.
+1. Review and replay the new local Supabase setup and four integration case records.
+2. Review the local confirmations; retain hosted verification as a limitation.
 3. Keep CQ-D001/CQ-D002 locally corrected and retested, with live verification pending; ST-03/ST-04 remain open.
 4. Prepare and deliver the shared presentation and demonstration, then check the final submission.
 

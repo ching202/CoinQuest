@@ -5,7 +5,11 @@
 **Course:** AD361 — Application Testing  
 **Original retest record:** November 27, 2026. **Latest status reconciliation:** December 9, 2026.
 
-## Current review update
+## Current local integration disposition — December 9
+
+Codex at Kyle's request installed the unchanged correction in a disposable local Supabase stack and captured [real API/browser evidence](../../kyle/LOCAL_INTEGRATION.md). CQ-D001: corrected and confirmed locally through browser persistence and a post-XP-update rollback. CQ-D002: corrected and confirmed locally through component/BB-16 classification and real API false/null row reuse retaining the row ID. Hosted deployment/closure remains pending. These additional confirmations are not Bashir's personal reruns. Historical report status below is retained in its original retest context.
+
+## Earlier review update
 
 The original November retest below is historical. Bashir's [personal rerun record](PERSONAL_RERUN.md), now merged in PR #12, reports repeated automated passes and BB-16 classification confirmation. The [December 9 independent audit](../../reviews/2026-12-09-final-audit.md) reproduces the automated counts. CQ-D002's false-row display is confirmed with synthetic browser data; live completion/reuse remains pending. CQ-D001's local rollback confirmation is unchanged; live integration remains pending.
 

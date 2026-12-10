@@ -1,0 +1,17 @@
+✔ LOCAL-01 all six App reads succeed through the real anonymous Data API (153.8611ms)
+✔ LOCAL-BB-06 real RPC persists XP 99, level 1, and awards a retry only once (828.264ms)
+✔ LOCAL-BB-07 real RPC persists XP 100, level 2, and awards a retry only once (714.1352ms)
+✔ LOCAL-BB-08 real RPC persists XP 101, level 2, and awards a retry only once (605.9344ms)
+✔ LOCAL-D002 FALSE record is completed in place through RPC (1139.0046ms)
+✔ LOCAL-D002 NULL record is completed in place through RPC (1172.4113ms)
+Rollback evidence: {"error":"LOCAL TEST: completion rejected after XP reached 100","stored":{"profile":{"xp":90,"level":1},"completions":[],"failureTrigger":true}}
+✔ LOCAL-BB-17 trigger fails after XP=100, real API returns error, database rolls back to XP=90 (1404.0161ms)
+✔ LOCAL-ACCESS local API cannot edit quest rewards or insert arbitrary profiles (937.9056ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9568.5983

@@ -1,0 +1,35 @@
+Browser tab: 8, Title: "frontend", URL: "http://127.0.0.1:5181/".
+The following is a diff from the previous accessibility tree with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 44-49, 51-71
+~			16 text Available Quests 1
+~		43 container
++			44 heading Plan a budget, Value: 3
++				45 text Plan a budget
++			46 text Disposable local test quest 1  XP Reward
++			47 button Complete Quest
++		48 heading Completed Quests, Value: 2
++			49 text Completed Quests
+~		50 text No completed quests yet.
++		51 heading Achievements, Value: 2
++			52 text Achievements
++		53 container
++			54 heading 🔒 Budget Starter, Value: 3
++				55 text 🔒 Budget Starter
++			56 text 100  XP Required Locked
++		57 heading Transactions, Value: 2
++			58 text Transactions
++		59 container
++			60 heading Sample income, Value: 3
++				61 text Sample income
++			62 text Synthetic test data + $ 150.00
++		63 container
++			64 heading Sample expense, Value: 3
++				65 text Sample expense
++			66 text Synthetic test data - $ 20.00
++		67 heading Savings Goals, Value: 2
++			68 text Savings Goals
++		69 container
++			70 heading Local savings goal, Value: 3
++				71 text Local savings goal
++			72 text $ 99.00  saved of $ 100.00 99 % complete
+The focused UI element is 1 AXWebArea frontend, URL: 127.0.0.1:5181/
