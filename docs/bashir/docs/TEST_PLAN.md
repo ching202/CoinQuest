@@ -1,13 +1,13 @@
 # CoinQuest — My Test Plan
 
-**December 8 follow-up:** The first-person six-case record below preserves Bashir's own November executions. Codex later ran eight additional cases at Kyle's request: seven pass, one fail. The current team total is **13 passed, 1 failed, 4 blocked**. See [follow-up evidence](../../kyle/BROWSER_FOLLOWUP.md), [requirements checklist](../../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../../FINAL_QUALITY_ASSESSMENT.md). The newer runs are not attributed to Bashir.
+**December 8 follow-up:** The first-person six-case record below preserves Bashir's own November executions. Codex later ran eight additional cases at Kyle's request: seven pass, one fail. The team total at that point was **13 passed, 1 failed, 4 blocked**. See [follow-up evidence](../../kyle/BROWSER_FOLLOWUP.md), [requirements checklist](../../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../../FINAL_QUALITY_ASSESSMENT.md). The newer runs are not attributed to Bashir.
 
 **Author:** Bashir Abdulkadir
 **Partner:** Kyle Kitching
 **Course:** AD361 — Application Testing
 **Version:** 3.0
 **Original execution update:** November 28, 2026. **Documentation review:** December 8, 2026
-**Current status:** 13 browser cases passed, 1 failed, 4 blocked; this combines Bashir's six original passes and the separately attributed follow-up. Live integration and final joint work remain pending.
+**Current status (December 9):** 17 browser cases passed, 1 failed, 0 blocked across disclosed environments. The four latest passes use real local Supabase and are attributed to Codex at Kyle's request. Hosted verification and final joint work remain pending. See [local integration](../../kyle/LOCAL_INTEGRATION.md).
 
 ## 1. My application and baseline
 
@@ -47,7 +47,7 @@ team review and verification. Code alone does not establish requirements.
 - Report executed, failed, blocked, and unverified work accurately.
 
 My broader planned checks also cover savings progress, quest persistence,
-empty data, and failure handling. These are not all completed.
+empty data, and failure handling. All 18 designed cases now have an observed outcome; BB-18 failed.
 
 ## 3. My scope
 
@@ -55,7 +55,7 @@ empty data, and failure handling. These are not all completed.
 | --- | --- | --- |
 | Financial analytics | Positive, zero, and negative net balances. | BB-01, BB-02, and BB-03 passed. |
 | Achievement thresholds | XP below, at, and above threshold 100. | BB-09, BB-10, and BB-11 passed with simulated service data. |
-| Quest completion | Rewards, completion records, retries, and failures. | Local automated evidence and simulated browser classification checks exist; live saves/persistence remain pending. |
+| Quest completion | Rewards, completion records, retries, and failures. | Real local API and browser saves/persistence/rollback now pass; hosted verification remains pending. |
 | Savings goals | Progress below, at, and above the target. | BB-12/13/14 passed in the [December 8 follow-up](../../kyle/BROWSER_FOLLOWUP.md); zero-target ST-04 remains open. |
 | Empty/error responses | Empty records and failed retrieval. | BB-04/05 passed; BB-18 failed the proposed ST-03 visible-error requirement in the December 8 follow-up. |
 | Defect management | Original evidence, corrections, status, and retesting. | Two reports updated; live verification pending. |
@@ -135,8 +135,7 @@ I also replayed BB-01 in fixture mode. I count it once rather than treating
 the replay as another distinct case.
 
 My original execution totals were eighteen designed, six executed, six passed, zero failed,
-and twelve then blocked. The current team totals, including the separately attributed
-December 8 follow-up, are thirteen passed, one failed, and four blocked.
+and twelve then blocked. The December 8 team totals were thirteen passed, one failed, and four blocked. The subsequent local integration run gives seventeen passed, one failed and zero blocked.
 
 Detailed records are in BLACK_BOX_TESTING.md. Screenshots are in
 ../evidence/browser/. The fixture runs demonstrate browser UI behavior
@@ -202,7 +201,7 @@ the December 8 review confirmed the [team AI log](../../kyle/AI_TESTING_LOG.md),
 | Unsupported Node version | Record warnings and use a supported version for subsequent validation. |
 | Dependency vulnerabilities | Preserve the finding for assessment without silently changing the baseline. |
 | Stale or conflicting documents | Keep README, plan, execution report, and defect statuses consistent. |
-| Unexecuted tests are overlooked | Keep four integration cases blocked with their reasons; disclose the BB-18 failure and limits in the assessment. |
+| Unexecuted tests are overlooked | Preserve dated blocked records and new local pass evidence; disclose BB-18 and hosted verification limits. |
 
 ST-03, failed-read feedback, and ST-04, zero-target savings handling,
 remain open according to Kyle's review decisions.
@@ -218,7 +217,7 @@ For each test, I require:
 - A safe environment appropriate to the operation.
 
 These conditions were sufficient for the six recorded browser cases
-within their stated scope. The later follow-up met setup criteria for eight more; four integration cases still lack a verified live environment.
+within their stated scope. The later follow-up met setup criteria for eight more; the last four cases now have a verified local integration environment, with hosted scope still unverified.
 
 ## 8. My exit criteria and current status
 
@@ -281,5 +280,9 @@ and the optional BB-01 replay used the same fixture mode.
 
 I cannot conclude that the live application is fully ready from these
 results. The SQL migration dependency, live integration verification,
-four remaining integration blockers, the recorded BB-18 failure, open findings, and remaining shared deliverables
+the recorded BB-18 failure, open findings, and remaining shared deliverables
 are explicitly retained for the final project assessment.
+
+## Local integration environment amendment — December 9
+
+Kyle approved a disposable local Supabase environment after hosted dashboard connection failures. Run [the pinned local setup](../../../local-demo/README.md). Entry criteria: Docker and the local stack ready, unchanged correction installed, synthetic fixture selected, and real App loaded with the local banner. Exit criteria: compare browser outcome after refresh with independently inspected stored data, preserve error evidence, and restore the normal DEMO fixture. Four browser cases and eight API tests pass; their execution is Codex-assisted and awaits partner review. Local schema/access rules, experimental CLI runtime and Windows listener behavior are disclosed setup limitations; they do not establish hosted security or production readiness.

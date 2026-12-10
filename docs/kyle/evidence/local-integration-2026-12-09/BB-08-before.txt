@@ -1,0 +1,75 @@
+Browser tab: 8, Title: "frontend", URL: "http://127.0.0.1:5181/".
+1 AXWebArea frontend, URL: 127.0.0.1:5181/
+	2 container Test environment
+		3 text LOCAL TEST DATABASE • Disposable sample data • Saves persist on this computer
+	4 container
+		5 text COINQUEST DASHBOARD
+		6 heading Turn student budgeting into a game., Value: 1
+			7 text Turn student budgeting into a game.
+		8 text CoinQuest uses quests, XP, savings goals, and transaction tracking to help students build better money habits.
+		9 container
+			10 text Total Income $ 150.00
+		11 container
+			12 text Total Expenses $ 20.00
+		13 container
+			14 text Active Goals 1
+		15 container
+			16 text Available Quests 1
+		17 heading Financial Analytics, Value: 2
+			18 text Financial Analytics
+		19 container
+			20 heading Net Balance, Value: 3
+				21 text Net Balance
+			22 text $ 130.00
+		23 container
+			24 heading Savings Rate, Value: 3
+				25 text Savings Rate
+			26 text 87 %
+		27 container
+			28 heading Financial Health, Value: 3
+				29 text Financial Health
+			30 text 90 /100
+		31 container
+			32 heading Transaction Summary, Value: 3
+				33 text Transaction Summary
+			34 text 1  income transactions 1  expense transactions
+		35 heading User Profiles, Value: 2
+			36 text User Profiles
+		37 container
+			38 heading Local Test Student, Value: 3
+				39 text Local Test Student
+			40 text student@example.test Level  2  •  100  XP
+		41 heading Available Quests, Value: 2
+			42 text Available Quests
+		43 container
+			44 heading Plan a budget, Value: 3
+				45 text Plan a budget
+			46 text Disposable local test quest 1  XP Reward
+			47 button Complete Quest
+		48 heading Completed Quests, Value: 2
+			49 text Completed Quests
+		50 text No completed quests yet.
+		51 heading Achievements, Value: 2
+			52 text Achievements
+		53 container
+			54 heading ★ Budget Starter, Value: 3
+				55 text ★ Budget Starter
+			56 text 100  XP Required Unlocked
+		57 heading Transactions, Value: 2
+			58 text Transactions
+		59 container
+			60 heading Sample income, Value: 3
+				61 text Sample income
+			62 text Synthetic test data + $ 150.00
+		63 container
+			64 heading Sample expense, Value: 3
+				65 text Sample expense
+			66 text Synthetic test data - $ 20.00
+		67 heading Savings Goals, Value: 2
+			68 text Savings Goals
+		69 container
+			70 heading Local savings goal, Value: 3
+				71 text Local savings goal
+			72 text $ 99.00  saved of $ 100.00 99 % complete
+
+The focused UI element is 1 AXWebArea frontend, URL: 127.0.0.1:5181/

@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-09",
+  "timezone": "America/New_York",
+  "recordedAt": "2026-12-10T01:56:48.352Z",
+  "executor": "Codex at Kyle’s request",
+  "baseline": "ec3bf1a9aa38bfb38a4ed7e570078c66056a956c",
+  "browser": "Codex in-app browser; browser engine version not independently captured",
+  "appUrl": "http://127.0.0.1:5181/",
+  "apiUrl": "http://127.0.0.1:54421",
+  "fixture": "Disposable local synthetic records; real Supabase/PostgREST/PostgreSQL",
+  "browserCases": {
+    "BB-06": "pass",
+    "BB-07": "pass",
+    "BB-08": "pass",
+    "BB-17": "pass"
+  },
+  "distinctCombinedCases": {
+    "passed": 17,
+    "failed": 1,
+    "blocked": 0
+  },
+  "apiTests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "componentTests": {
+    "passed": 37,
+    "failed": 0
+  },
+  "pgliteTests": {
+    "passed": 18,
+    "failed": 0
+  },
+  "coverageRerun": false,
+  "hostedChanges": false,
+  "appSourceUnchanged": true,
+  "correctionSqlUnchanged": true,
+  "hashes": {
+    "api-results.txt": "1a89b4ebc43c702822608ee6739606efc86ee4a2e0612e3ba4bcfcc74355dc80",
+    "BB-06-before.txt": "11108a9ea779397b767e0d340e33e9e5c1ac5a35693e4471686c5f2ca5fea593",
+    "BB-06-database.json": "cf80b0f461cbff056d7a1dae3854ba99a8233f1c2ea24810f6af0155da72b42d",
+    "BB-06-reload.jpg": "45a0453c0a60935ddb8ad7c6cb863d237f1a6a0e3ee1d955a64711804e4da457",
+    "BB-06-reload.txt": "cd376af34514a744cae4c6b4f7b85d6b5216a2114d9f73390d6770de52be9a73",
+    "BB-07-before.txt": "80cb63bf66f4a5a6c33838c250c76dbf9fcbc062fe0b4694cf9ae969c901c2c8",
+    "BB-07-database.json": "143e5db1308bbe0166b4dd69b563e79458b154d93ee97996e9952deb1f2e12c1",
+    "BB-07-reload.jpg": "a23a86fdd95ce8e2e79c7863edfb22942ad8526947eeae96686180632e4d3dc7",
+    "BB-07-reload.txt": "6f7d4de396d80558a2546e6ff1e1e2a219c6a773d13138ee86b0f1305a735d16",
+    "BB-08-before.txt": "9be304462a2f233d5105da564efb9f4f94c1b302238cf5afbf8799c1b62992ad",
+    "BB-08-database.json": "fef60d5d129a8b1c22a6fabba06eb030d44fe0d5e38418084d2dc8b7760bd1cb",
+    "BB-08-reload.jpg": "47f60a1a7d62f543c52012a3d31ac185b8aa0ec0e6939c3748ee19be6b9fd1be",
+    "BB-08-reload.txt": "3fdae4b55dee9ac1e5478d04c759b5c55815c2bad9e34373c70b6a39a09ef4b5",
+    "BB-17-before.txt": "0bb346bb5b150d34b767f03ad3ac78e399c8921adbbf115ef88001facb293ea7",
+    "BB-17-console.json": "2b9e834fcd08f5c04e73bb7a29c7e54c06c6e3aef95267d454b8dcba6a809515",
+    "BB-17-database.json": "8f2fcc6fe06437964110d1c9e445b141ebedb1754f08655d9dc13d2fbb739536",
+    "BB-17-error.jpg": "62fcd12ffebc2a3a1d726468a724e7696cfb36d96128daa3687e97ddb208624e",
+    "BB-17-error.txt": "7b7735e32c6033d4a7551d804ef0d224a040e971363a7e466a1f84c5a0a36343",
+    "BB-17-reload.jpg": "457d8cf6c1c63c3cbc2b77852083aa20cd3a5ece4dc39426c356a48bc62cba6f",
+    "BB-17-reload.txt": "0bb346bb5b150d34b767f03ad3ac78e399c8921adbbf115ef88001facb293ea7",
+    "build-results.txt": "9886ca82208ae8125bae8968ee4c5bef6c7453aba42cf4d951d18113f5814bbe",
+    "component-results.json": "f602702ca9ce5903a996537364a36f4645c964abe5788b6922db82c18a0ba6a4",
+    "component-results.txt": "839e9bc9e685e72b4ad7cbc1f20beecea981b5fbcf515a5c683b3262c85b5335",
+    "lint-results.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "restart-after.json": "eab5586bef6a1c1fe4ee2477c0f26978e33ab36fefc6bd025dcde2d8a526a6b2",
+    "restart-before.json": "eab5586bef6a1c1fe4ee2477c0f26978e33ab36fefc6bd025dcde2d8a526a6b2",
+    "sql-results.txt": "3ead320cd9df3e9af23b01f244ec2b1d6109b8cd16c3b16c90991493c3ce8530"
+  },
+  "lint": {
+    "exitCode": 0
+  },
+  "build": {
+    "exitCode": 0
+  },
+  "serviceRestartPersistence": {
+    "passed": true,
+    "before": "restart-before.json",
+    "after": "restart-after.json"
+  },
+  "setupHashes": {
+    "frontend/src/App.jsx": "29460de0075467c06ef6316af0cbbb2a798ff6edce293815785afac10c17942a",
+    "supabase/migrations/202611240001_complete_quest.sql": "e08ace160c29a110cb20f3040b63e90288b9c3bc9e677350b7bba6da6b8ddfde",
+    "frontend/vite.local.config.mjs": "c9c66bfc71badcf6b0bb3daf3246d3c213a0bb944ab30c4ec45ac6b5e3bb386a",
+    "local-demo/control.mjs": "2ddf4c1c3a668bb362b928441dd459799790e651d3374d4f1d50ab78a68abff1",
+    "local-demo/start.mjs": "dec83d34e4400b70b53a541cc7a82007d6562f9d248899f538e25f183d8e143f",
+    "local-demo/api.test.mjs": "20507fbf57689eb3c42c65bbec7500ff7c4c76714a6393d746ed44b3036a84d9",
+    "local-demo/supabase/config.jsonc": "22e34e4d3a08942eac802dc7c3a59310884e79a24305c7fc2dbd1b6a3ffe5288",
+    "local-demo/supabase/supabase.lock": "894a43df29462b402198d18a7b5bad629dd8cea883e49080568618c88dca77ce",
+    "local-demo/supabase/migrations/202611230001_local_fixture_schema.sql": "dfb470348b8a5e6e0813b5eb12c59a2756169b372b1174a1311ccaff0a7780c9",
+    "local-demo/supabase/migrations/202611250001_local_rpc_access.sql": "13fd81ec0e9fe316b9aa627cef192edd552aea4b0afa81fcc2f900f2ba95f18f"
+  }
+}

@@ -51,7 +51,7 @@ The test:baseline script retains its earlier name for the 28 ordinary/characteri
 - Once the dashboard is reachable, complete the database preflight, agree on deployment, and test the real app with controlled data. Do not deploy only the frontend or silently repair historical XP.
 - ST-03 (read errors displayed as empty data) and ST-04 (zero savings target) remain open by Kyle's decision; include them in the final quality assessment.
 - Four actual AI-supported activities are documented with real prompts, response use, evidence and Kyle's review decisions. Separate chats are not required.
-- PR #10 is approved and merged. Bashir's six browser passes and documentation have been reviewed; four integration cases remain blocked after the additional follow-up. Presentation/demo remains joint work, and live deployment/verification remains pending.
+- PR #10 is approved and merged. Bashir's six browser passes and documentation have been reviewed; the four remaining integration cases now pass in [local Supabase](LOCAL_INTEGRATION.md). Presentation/demo remains joint work, and hosted deployment/verification remains pending.
 
 Kyle's latest confirmation accepts both fixes and leaves ST-03/ST-04 open after the guided comparison. The [manual-review guide](MANUAL_REVIEW_GUIDE.md) remains available as a reference. The [contribution summary](CONTRIBUTION_SUMMARY.md) and [Bashir handoff](BASHIR_HANDOFF.md) distinguish completed technical work from remaining student/team work.
 

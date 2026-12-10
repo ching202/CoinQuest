@@ -1,0 +1,27 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  "project_id": "coinquest-local-final",
+  "experimental": { "stack": true },
+  "api": {
+    "enabled": true,
+    "port": 54421,
+    "schemas": ["public"],
+    "extra_search_path": ["public", "extensions"],
+    "max_rows": 1000,
+    "auto_expose_new_tables": false
+  },
+  "db": {
+    "port": 54422,
+    "shadow_port": 54420,
+    "major_version": 17,
+    "migrations": { "enabled": true, "schema_paths": [] },
+    "seed": { "enabled": true, "sql_paths": ["./seed.sql"] }
+  },
+  "studio": { "enabled": true, "port": 54423, "api_url": "http://127.0.0.1" },
+  "auth": { "enabled": true, "site_url": "http://127.0.0.1:5181", "enable_signup": false },
+  "local_smtp": { "enabled": false },
+  "storage": { "enabled": false },
+  "realtime": { "enabled": false },
+  "edge_runtime": { "enabled": false },
+  "analytics": { "enabled": false }
+}

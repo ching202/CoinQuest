@@ -1,0 +1,3 @@
+Browser tab: 8, Title: "frontend", URL: "http://127.0.0.1:5181/".
+There has been no change in the accessibility tree.
+The focused UI element is 0 AXWebArea frontend, URL: 127.0.0.1:5181/

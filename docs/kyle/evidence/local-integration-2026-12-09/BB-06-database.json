@@ -1,0 +1,15 @@
+{
+  "profile": {
+    "xp": 99,
+    "level": 1
+  },
+  "completions": [
+    {
+      "id": "203e7feb-92e7-4966-8194-97bda49a4461",
+      "user_id": "00000000-0000-4000-8000-000000000001",
+      "quest_id": "10000000-0000-4000-8000-000000000001",
+      "completed": true
+    }
+  ],
+  "failureTrigger": false
+}

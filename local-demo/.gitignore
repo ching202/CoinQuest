@@ -1,0 +1,3 @@
+supabase/migrations/202611240001_complete_quest.sql
+*.local.json
+*.log

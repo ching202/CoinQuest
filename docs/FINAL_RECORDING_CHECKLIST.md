@@ -17,7 +17,7 @@ The assignment supplied to this workspace lists **December 16, 2026 at 11:59pm**
 | Static and white-box testing | Kyle | Explain the guided App.jsx inspection, clean lint versus logic defects, statement/branch/collection testing and coverage limits. |
 | Defect and correction/confirmation | Both | Bashir introduces the defect record and original result. Kyle shows the relevant correction and executes its confirmation test. |
 | AI use and human review | Both | Explain actual prompts, assistance, verification and decisions. Do not claim AI-generated wording or commands were independently authored/executed. |
-| Results and final quality assessment | Both | State 13 browser passes, 1 failure, 4 blocked; 37 component and 18 local SQL passes. Explain live integration limits, ST-03/ST-04 and dependency findings. |
+| Results and final quality assessment | Both | State 17 browser passes, 1 failure, 0 blocked across disclosed environments; 37 component, 18 PGlite SQL and eight local API passes. Explain hosted integration limits, ST-03/ST-04 and dependency findings. |
 
 ## Demonstration that does not depend on Supabase
 
@@ -38,3 +38,7 @@ The assignment supplied to this workspace lists **December 16, 2026 at 11:59pm**
 - [ ] README links all final artifacts; final course submission is completed before the applicable deadline.
 
 Do not mark these complete based on preparation by Codex. The students' actual review, recordings and submission are still required.
+
+## Real local database demonstration option
+
+The [local Supabase setup](../local-demo/README.md) now supports a real quest save and refresh. Bashir can prepare BB-07, show 99 XP, complete the quest and show 100 XP/level 2 after refresh. Kyle can prepare BB-17, show the visible failure and independently inspect rollback to 90 XP/no completion, then execute `node --test local-demo/api.test.mjs` from the root. Restore DEMO afterward. Label synthetic data and local database scope. The earlier simulated fixture/PGlite demonstration remains valid within its stated limits.

@@ -1,0 +1,12 @@
+
+ RUN  v5.1.1 C:/Users/Ching/Documents/Codex/2026-11-24/th/work/CoinQuest-local-supabase/frontend
+
+ ✓ src/App.defects.test.jsx (9 tests) 919ms
+ ✓ src/App.test.jsx (28 tests) 1231ms
+
+ Test Files  2 passed (2)
+      Tests  37 passed (37)
+   Start at  20:51:55
+   Duration  6.54s (environment 58%, tests 18%, setup 13%, import 7%, transform 4%)
+
+JSON report written to C:/Users/Ching/Documents/Codex/2026-11-24/th/work/CoinQuest-local-supabase/local-demo/component-results.local.json

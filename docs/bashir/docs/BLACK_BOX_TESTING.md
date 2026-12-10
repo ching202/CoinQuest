@@ -6,7 +6,12 @@
 
 **Original design baseline:** Supplied CoinQuest-main.zip; see TEST_PLAN.md for source identity.
 
-**Bashir's November record:** Six distinct browser cases passed: BB-01, BB-02, BB-03, BB-09, BB-10, BB-11; twelve were blocked. Five new cases used the simulated-service page. **Current combined status (December 8):** Codex executed eight additional cases at Kyle's request; totals are **13 passed, 1 failed, 4 blocked** across 18 planned cases. See [follow-up evidence and attribution](../../kyle/BROWSER_FOLLOWUP.md).
+**Bashir's November record:** Six distinct browser cases passed: BB-01, BB-02, BB-03, BB-09, BB-10, BB-11; twelve were blocked. Five new cases used the simulated-service page. **Historical combined status (December 8):** Codex executed eight additional cases at Kyle's request; totals are **13 passed, 1 failed, 4 blocked** across 18 planned cases. See [follow-up evidence and attribution](../../kyle/BROWSER_FOLLOWUP.md).
+
+
+## December 9 local integration update
+
+Codex, at Kyle's request, executed BB-06/07/08/17 against real local Supabase and PostgreSQL with disposable synthetic data. All four passed. The current distinct-case total is **17 passed, 1 failed, 0 blocked**, across the recorded environments. These are not Bashir's personal executions or hosted Supabase confirmations. [Setup, observed results, screenshots, database evidence and limits](../../kyle/LOCAL_INTEGRATION.md).
 
 ## Latest personal replay
 
@@ -151,9 +156,9 @@ For each fixture execution, I selected the named case and let the page reload/re
 - **Test data:** Profile XP 98, level 1; available quest reward 1.
 - **Steps:** I click Complete Quest once and reload after success.
 - **Expected result:** XP 99, level 1; quest remains completed after reload.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — controlled quest/profile fixtures and approved integration setup are not yet confirmed. The corrected quest action requires its database RPC/migration.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Actual result (December 9):** 99 XP, level 1 and one true completion persisted after reload.
+- **Status:** Pass in the local Supabase environment; hosted verification remains pending.
+- **Execution environment/commit/evidence:** Codex at Kyle's request; unchanged corrected App, real local API/PostgreSQL and synthetic records. [Full evidence and reproduction](../../kyle/LOCAL_INTEGRATION.md).
 
 ### BB-07 — At first level boundary
 
@@ -161,9 +166,9 @@ For each fixture execution, I selected the named case and let the page reload/re
 - **Test data:** Profile XP 99, level 1; available quest reward 1.
 - **Steps:** I click Complete Quest once and reload after success.
 - **Expected result:** XP 100, level 2; one completion record; quest appears in Completed Quests.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — controlled quest/profile fixtures and approved integration setup are not yet confirmed. The corrected quest action requires its database RPC/migration.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Actual result (December 9):** 100 XP, level 2 and one true completion persisted after reload; the completed card was visible.
+- **Status:** Pass in the local Supabase environment; hosted verification remains pending.
+- **Execution environment/commit/evidence:** Codex at Kyle's request; unchanged corrected App, real local API/PostgreSQL and synthetic records. [Full evidence and reproduction](../../kyle/LOCAL_INTEGRATION.md).
 
 ### BB-08 — Above first level boundary
 
@@ -171,9 +176,9 @@ For each fixture execution, I selected the named case and let the page reload/re
 - **Test data:** Profile XP 100, level 2; available quest reward 1.
 - **Steps:** I click Complete Quest once and reload after success.
 - **Expected result:** XP 101, level 2; reward applied once.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — controlled quest/profile fixtures and approved integration setup are not yet confirmed. The corrected quest action requires its database RPC/migration.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Actual result (December 9):** 101 XP, level 2 and one true completion persisted after reload.
+- **Status:** Pass in the local Supabase environment; hosted verification remains pending.
+- **Execution environment/commit/evidence:** Codex at Kyle's request; unchanged corrected App, real local API/PostgreSQL and synthetic records. [Full evidence and reproduction](../../kyle/LOCAL_INTEGRATION.md).
 
 ### BB-09 — Below achievement threshold
 
@@ -274,11 +279,11 @@ For each fixture execution, I selected the named case and let the page reload/re
 
 - **Technique:** State transition; error handling.
 - **Test data:** Profile XP 90, level 1; quest reward 10. On the original client, force the second write to fail. On Kyle’s corrected branch, use an approved test-only failure inside the completion transaction after its XP update. A generic rejected network request alone does not prove database rollback.
-- **Steps:** I will trigger the controlled completion failure, compare profile XP and completion records through approved test access, inspect user feedback, and reload. The browser/integration run is not yet performed.
+- **Steps:** I will trigger the controlled completion failure, compare profile XP and completion records through approved test access, inspect user feedback, and reload. The steps were executed by Codex on December 9 in the local integration environment.
 - **Expected result:** XP stays at 90, no completion is recorded, and the UI does not claim success. The original defect evidence is retained separately; Kyle’s local SQL rollback test is not this browser case.
-- **Actual result:** Not observed in a browser.
-- **Status:** Blocked — a controlled transactional failure scenario and approved corrected-app integration setup are not yet available.
-- **Execution environment/commit/evidence:** Pending browser execution.
+- **Actual result (December 9):** The deliberate post-XP-update failure showed a visible error, preserved 90 XP and left no completion in PostgreSQL; reload preserved that state.
+- **Status:** Pass in the local Supabase environment; hosted verification remains pending.
+- **Execution environment/commit/evidence:** Codex at Kyle's request; unchanged corrected App, real local API/PostgreSQL and synthetic records. [Full evidence and reproduction](../../kyle/LOCAL_INTEGRATION.md).
 
 ### BB-18 — Transaction fetch fails
 
@@ -299,7 +304,7 @@ For each fixture execution, I selected the named case and let the page reload/re
 | SV-03, simulated source logic | Failed transaction read produces empty transaction state and zero calculations. | BB-18 / additional review concern, not a third confirmed defect report |
 | SV-04, original simulated source logic | 1000 income and 250 expenses produce 750 net and 75% savings rate. | Historical arithmetic diagnostic; different data from executed BB-01. |
 
-**Bashir's historical totals:** 18 specified; 6 personally observed passes; 12 then blocked. **Combined current totals:** 14 distinct cases executed, 13 passed, 1 failed, 4 blocked (BB-06/07/08/17). The eight additional executions are attributed to Codex at Kyle's request.
+**Bashir's historical totals:** 18 specified; 6 personally observed passes; 12 then blocked. **Combined December 8 totals (historical):** 14 distinct cases executed, 13 passed, 1 failed, 4 blocked (BB-06/07/08/17). The eight additional executions are attributed to Codex at Kyle's request.
 
 | Technique | Recorded browser execution |
 | --- | --- |
@@ -321,7 +326,7 @@ Kyle has proposed corrections in PR #10, and my local automated rerun passed. Br
 
 The reports, screenshots and harness are already committed to PR #9. The December 8 review checked the case counts, links, source identity and screenshot hashes and independently replayed the six fixture cases; see [review verification](../../reviews/2026-12-08-pr9-review.md).
 
-1. Agree on the four remaining integration cases (BB-06/07/08/17); retain the documented access blocker or record actual execution.
+1. Review/replay the four new local integration passes (BB-06/07/08/17); retain hosted verification as a limitation.
 2. Keep CQ-D001/CQ-D002 browser/live confirmation separate from the six financial/achievement cases. Corrected quest persistence depends on the database migration and appropriate integration verification.
 3. Include blocked cases, ST-03/ST-04 and integration limitations in the final quality assessment.
 4. Prepare the shared presentation and demonstration with Kyle.
