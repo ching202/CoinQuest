@@ -1,6 +1,6 @@
 # CoinQuest final-project status
 
-Updated December 8, 2026. Final due December 16, 2026 at 11:59pm, according to the supplied assignment. This is the current shared status; dated demonstration and execution records retain their historical context.
+Updated December 9, 2026. Final due December 16, 2026 at 11:59pm, according to the supplied assignment. This is the current shared status; dated demonstration and execution records retain their historical context.
 
 ## Evidence and disposition
 
@@ -14,7 +14,7 @@ Updated December 8, 2026. Final due December 16, 2026 at 11:59pm, according to t
 | Defects | [CQ-D001/CQ-D002](bashir/docs/DEFECT_REPORTS.md) locally corrected and retested; BB-16 now confirms false-row display in a simulated browser; quest saves/live confirmation remain pending; not closed. |
 | AI use | [Kyle's focused activities](kyle/AI_TESTING_LOG.md), [review decisions](kyle/REVIEW_DECISIONS.md), and [Bashir's transparency notes](bashir/docs/Myparts.md) preserve actual prompts, context, response use and attribution. |
 | Contributions | [Shared summary](kyle/CONTRIBUTION_SUMMARY.md) and [Bashir's detailed record](bashir/docs/CONTRIBUTIONS.md). Both partners have commits/PRs. |
-| Presentation/demo | Pending joint work; both partners must speak and participate. |
+| Presentation/demo | Slides and combined recording pending. Kyle confirms the separate-recording format is instructor-approved; both partners must speak and demonstrate. [Checklist](FINAL_RECORDING_CHECKLIST.md). |
 
 ## Repository and review
 
@@ -26,7 +26,7 @@ Codex independently replayed the six fixture cases and reran the automated check
 
 ## Remaining work, in order
 
-1. Review the [eight-case follow-up](kyle/BROWSER_FOLLOWUP.md), including the failed BB-18/ST-03 case. Four integration cases remain blocked: BB-06/07/08/17.
+1. Retain the merged [eight-case follow-up](kyle/BROWSER_FOLLOWUP.md), [Bashir's personal rerun](bashir/docs/PERSONAL_RERUN.md) and [December 9 independent verification](reviews/2026-12-09-final-audit.md). Four integration cases remain blocked: BB-06/07/08/17.
 2. Resolve or retain the live integration limitation. Before any migration, inspect [database preflight requirements](kyle/CORRECTION_REVIEW.md). Successful persistence, failure handling and retries need controlled live verification before claiming live defect closure. Do not infer deployment from a merged PR.
 3. Both partners review the [draft quality assessment](FINAL_QUALITY_ASSESSMENT.md) and [requirements checklist](REQUIREMENTS_CHECKLIST.md). ST-03/ST-04, blocked cases, integration limits and prior dependency advisories remain visible.
 4. Prepare and rehearse the shared presentation/demo. Show the running app, an executed test, a defect/finding and its correction or confirmation. A fixture demonstration must be labeled as simulated.
@@ -35,3 +35,7 @@ Codex independently replayed the six fixture cases and reran the automated check
 The local checks support the corrected behavior within their tested scope. They do not establish live Supabase deployment, permissions, persistence, concurrency, or production readiness.
 
 **Latest live-access check:** Kyle opened the project; the dashboard reported Unhealthy and Table Editor timed out. No SQL ran and current migration/function installation remains unknown. See [the access record](kyle/evidence/browser-followup-2026-12-08/LIVE_ACCESS.txt).
+
+## Latest review and risk assessment
+
+Bashir merged PRs #12 and #11; main at the start of this audit was d6487e8. His personal rerun record reports the same 13/1/4 browser totals. Codex independently reproduced 37 component/18 SQL passes, lint/build and coverage on that merged baseline. These are repeats, not extra distinct cases. The [dependency assessment](DEPENDENCY_ASSESSMENT.md) confirms 12 development-tree findings (including one critical); the production-only audit reports 0. Findings remain open. No new live Supabase inspection was performed on December 9.

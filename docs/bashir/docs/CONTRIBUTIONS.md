@@ -96,3 +96,7 @@ presentation, deployment, or final submission is complete.
 - Bashir: https://github.com/ching202/CoinQuest/pull/9
 - Kyle: https://github.com/ching202/CoinQuest/pull/10 (approved by Bashir and merged).
 Current shared status: [PROJECT_STATUS.md](../../PROJECT_STATUS.md). The December 8 cleanup/reverification was performed with Codex at Kyle's request and does not add personal execution claims for either student.
+
+## Latest personal rerun contribution
+
+[PR #12](https://github.com/ching202/CoinQuest/pull/12) adds my [personal rerun record](PERSONAL_RERUN.md) for PR #9/#10/#11 snapshots and all 14 available fixture cases. Both #11 and #12 are merged. This preserves the initial Codex execution attribution and does not add distinct cases. The [December 9 independent audit](../../reviews/2026-12-09-final-audit.md) is a separate Codex run at Kyle's request.

@@ -8,6 +8,10 @@
 
 **Bashir's November record:** Six distinct browser cases passed: BB-01, BB-02, BB-03, BB-09, BB-10, BB-11; twelve were blocked. Five new cases used the simulated-service page. **Current combined status (December 8):** Codex executed eight additional cases at Kyle's request; totals are **13 passed, 1 failed, 4 blocked** across 18 planned cases. See [follow-up evidence and attribution](../../kyle/BROWSER_FOLLOWUP.md).
 
+## Latest personal replay
+
+Bashir's merged [PR #12 record](PERSONAL_RERUN.md) reports personally replaying all 14 available cases: the same 13 passes and BB-18 failure. It adds no distinct cases. The original screenshots and Codex follow-up observations below retain their original executor attribution; no new screenshot from the personal rerun is claimed.
+
 ## My execution status
 
 I first observed BB-01 using the ordinary local application and supplied dashboard/transaction screenshots. I later ran the fixture page in my browser and supplied screenshots for BB-02, BB-03, BB-09, BB-10, and BB-11. The expected dashboard calculations and XP achievement states matched the visible results.

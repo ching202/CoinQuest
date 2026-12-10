@@ -33,3 +33,7 @@ See [current shared status](../PROJECT_STATUS.md), [the review record](../review
 Bashir retains ownership of black-box execution and defect records. A passing component test is not a substitute for his browser case results. ST-03 and ST-04 remain open by Kyle's decision.
 
 December 8 follow-up: [eight additional cases](BROWSER_FOLLOWUP.md), seven pass/one fail (ST-03), executed by Codex at Kyle's request. See [requirements alignment](../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../FINAL_QUALITY_ASSESSMENT.md).
+
+## Latest shared review
+
+Bashir's [PR #12 personal rerun](../bashir/docs/PERSONAL_RERUN.md) reports automated checks at three snapshots and repeats of all 14 available browser cases. He merged #11 and #12. The [December 9 audit](../reviews/2026-12-09-final-audit.md) independently reproduces the automated results at Kyle's request; these runs remain attributed to Codex. Kyle confirms that combining separately recorded presentation sections is instructor-approved. Actual slides, both partners' speaking/demo participation and final submission remain pending.

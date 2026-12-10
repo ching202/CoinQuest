@@ -4,7 +4,7 @@ CoinQuest is a gamified student budgeting application designed to help users bui
 
 ## Final-project testing contribution
 
-Start with the [current project status and remaining work](docs/PROJECT_STATUS.md), [Bashir's testing package](docs/bashir/README.md), and [Kyle's testing walkthrough](docs/kyle/START_HERE.md). The [partner contribution summary](docs/kyle/CONTRIBUTION_SUMMARY.md) links both partners' records.
+Start with the [current project status and remaining work](docs/PROJECT_STATUS.md), [Bashir's testing package](docs/bashir/README.md), and [Kyle's testing walkthrough](docs/kyle/START_HERE.md). The [partner contribution summary](docs/kyle/CONTRIBUTION_SUMMARY.md) links both partners' records. See the [December 9 final audit](docs/reviews/2026-12-09-final-audit.md), [Bashir's personal rerun record](docs/bashir/docs/PERSONAL_RERUN.md), and [recording/submission checklist](docs/FINAL_RECORDING_CHECKLIST.md).
 
 Recorded browser results: **13 passed, 1 failed, 4 blocked** across 18 planned cases. Bashir supplied six passes; Codex executed eight additional cases at Kyle's request. See the [requirements checklist](docs/REQUIREMENTS_CHECKLIST.md), [follow-up evidence](docs/kyle/BROWSER_FOLLOWUP.md) and [draft quality assessment](docs/FINAL_QUALITY_ASSESSMENT.md). The corrected component suite has 37 passing cases and the local SQL suite has 18; lint and build pass. Browser fixtures use a simulated read-only service, and SQL checks use local PGlite.
 
