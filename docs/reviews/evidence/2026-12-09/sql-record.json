@@ -1,0 +1,15 @@
+{
+  "check": "sql",
+  "source": "d6487e8f44d87db78d6bce6f5d3b6aabd98d6763",
+  "executor": "Codex at Kyle’s request; not Bashir’s personal run",
+  "node": "v24.22.3",
+  "started": "2026-12-10T00:59:26.857Z",
+  "completed": "2026-12-10T00:59:33.402Z",
+  "command": [
+    "node",
+    "--test",
+    "database/complete-quest.test.js"
+  ],
+  "exitCode": 0,
+  "error": null
+}

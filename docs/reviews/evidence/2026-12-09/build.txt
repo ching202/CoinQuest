@@ -1,0 +1,12 @@
+vite v8.0.16 building client environment for production...
+transforming...✓ 60 modules transformed.
+rendering chunks...
+computing gzip size...
+../../../outputs/CoinQuest-final-audit-2026-12-09/build/index.html                   0.45 kB │ gzip:   0.29 kB
+../../../outputs/CoinQuest-final-audit-2026-12-09/build/assets/index-CZ487n5G.css    2.10 kB │ gzip:   0.98 kB
+../../../outputs/CoinQuest-final-audit-2026-12-09/build/assets/index-7WmHs2s-.js   398.77 kB │ gzip: 113.10 kB
+
+✓ built in 998ms
+
+(!) outDir C:\Users\Ching\Documents\Codex\2026-11-24\th\outputs\CoinQuest-final-audit-2026-12-09\build is not inside project root and will not be emptied.
+Use --emptyOutDir to override.

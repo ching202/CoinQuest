@@ -1,0 +1,1 @@
+Fixture verification passed: 14 datasets, immutable reads, disabled writes, isolated read errors and intended boundary values. No browser cases were executed by this script.

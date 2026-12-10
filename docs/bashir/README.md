@@ -2,6 +2,8 @@
 
 **December 8 follow-up:** The first-person six-case record below preserves Bashir's own November executions. Codex later ran eight additional cases at Kyle's request: seven pass, one fail. The current team total is **13 passed, 1 failed, 4 blocked**. See [follow-up evidence](../kyle/BROWSER_FOLLOWUP.md), [requirements checklist](../REQUIREMENTS_CHECKLIST.md) and [draft assessment](../FINAL_QUALITY_ASSESSMENT.md). The newer runs are not attributed to Bashir.
 
+**Latest personal rerun:** [PR #12 record](docs/PERSONAL_RERUN.md) reports my repeats of all 14 available browser cases and the automated suites on three snapshots. PRs #11/#12 are merged. See the [independent December 9 audit](../reviews/2026-12-09-final-audit.md). Earlier execution records below remain historical.
+
 **Bashir Abdulkadir | Partner: Kyle Kitching | AD361**
 
 My assigned sections are test planning, black-box testing, and defect

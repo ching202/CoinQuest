@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-09",
+  "timezone": "America/New_York",
+  "source": "d6487e8f44d87db78d6bce6f5d3b6aabd98d6763",
+  "executor": "Codex at Kyle’s request",
+  "environment": "Windows; Node v24.22.3; existing installed dependencies reused via a workspace junction; direct versions checked against the unchanged lockfile; not a fresh npm ci",
+  "snapshotsWithIdenticalFrontendAndSql": [
+    "3bc7632c3bab5bebd01143b764f0a5f120747737",
+    "6582a3bc0e90a158b6428b7af431c150f9706012",
+    "a693c6bb01fdb673578e4c3753a0a588b6abe150"
+  ],
+  "browserHarnessUnchangedFrom": "a693c6bb01fdb673578e4c3753a0a588b6abe150",
+  "browserRerunThisAudit": false,
+  "component": {
+    "passed": 37,
+    "failed": 0,
+    "skipped": 0
+  },
+  "sql": {
+    "passed": 18,
+    "failed": 0,
+    "skipped": 0
+  },
+  "appCoverage": {
+    "lines": {
+      "total": 87,
+      "covered": 85,
+      "skipped": 0,
+      "pct": 97.7
+    },
+    "functions": {
+      "total": 26,
+      "covered": 26,
+      "skipped": 0,
+      "pct": 100
+    },
+    "statements": {
+      "total": 99,
+      "covered": 97,
+      "skipped": 0,
+      "pct": 97.97
+    },
+    "branches": {
+      "total": 74,
+      "covered": 73,
+      "skipped": 0,
+      "pct": 98.64
+    }
+  },
+  "audit": {
+    "command": "pnpm dlx npm@11.19.1 audit --package-lock-only --json",
+    "exitCode": 1,
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 4,
+      "high": 7,
+      "critical": 1,
+      "total": 12
+    },
+    "productionCommand": "pnpm dlx npm@11.19.1 audit --package-lock-only --omit=dev --json",
+    "productionExitCode": 0,
+    "productionVulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "packages": [
+      {
+        "name": "@eslint/config-array",
+        "version": "0.23.5",
+        "devOnly": true,
+        "severity": "moderate",
+        "fixAvailable": true
+      },
+      {
+        "name": "baseline-browser-mapping",
+        "version": "2.10.33",
+        "devOnly": true,
+        "severity": "moderate",
+        "fixAvailable": true
+      },
+      {
+        "name": "brace-expansion",
+        "version": "5.0.6",
+        "devOnly": true,
+        "severity": "high",
+        "fixAvailable": true
+      },
+      {
+        "name": "browserslist",
+        "version": "4.28.2",
+        "devOnly": true,
+        "severity": "high",
+        "fixAvailable": true
+      },
+      {
+        "name": "cross-spawn",
+        "version": "7.0.6",
+        "devOnly": true,
+        "severity": "critical",
+        "fixAvailable": true
+      },
+      {
+        "name": "eslint",
+        "version": "10.4.1",
+        "devOnly": true,
+        "severity": "moderate",
+        "fixAvailable": true
+      },
+      {
+        "name": "minimatch",
+        "version": "10.2.5",
+        "devOnly": true,
+        "severity": "moderate",
+        "fixAvailable": true
+      },
+      {
+        "name": "nanoid",
+        "version": "3.3.12",
+        "devOnly": true,
+        "severity": "high",
+        "fixAvailable": true
+      },
+      {
+        "name": "postcss",
+        "version": "8.5.15",
+        "devOnly": true,
+        "severity": "high",
+        "fixAvailable": true
+      },
+      {
+        "name": "source-map-js",
+        "version": "1.2.1",
+        "devOnly": true,
+        "severity": "high",
+        "fixAvailable": true
+      },
+      {
+        "name": "vite",
+        "version": "8.0.16",
+        "devOnly": true,
+        "severity": "high",
+        "fixAvailable": true
+      },
+      {
+        "name": "zod",
+        "version": "4.4.3",
+        "devOnly": true,
+        "severity": "high",
+        "fixAvailable": true
+      }
+    ]
+  },
+  "directVersions": {
+    "@supabase/supabase-js": "2.106.2",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "@electric-sql/pglite": "0.6.0",
+    "@eslint/js": "10.0.1",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/jest-dom": "8.0.0",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.13",
+    "@types/react": "19.2.15",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitest/coverage-v8": "5.1.1",
+    "eslint": "10.4.1",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-react-refresh": "0.5.2",
+    "globals": "17.6.0",
+    "jsdom": "31.0.1",
+    "vite": "8.0.16",
+    "vitest": "5.1.1"
+  },
+  "hashes": {
+    "build-record.json": "64e1aa61c5d6980a386e4e37d2bc326f51fca1c28b979863828b3d7157674f15",
+    "build.txt": "af5b4542d798b15010f5d496875264c0a206b143dd46f90c9a2bce97e79ddfeb",
+    "component-record.json": "ff50ada1f31a813e1648bddddab612331b909500c91fefefa67589df958d982d",
+    "component-results.json": "51ad33c3c53971fbc81c68bcbb816f3d27f54f41132f379a0b3b8daebfbf19a4",
+    "component.txt": "508c8b1fc66040693066fb094c10b83a679122731243c044c72ebdc74bdb23ad",
+    "coverage-summary.json": "86e056e0977017d691cb0f1f5a44342b259d999438e3b63a47317c8cbb179c01",
+    "dependency-audit-production.json": "dc1e7ac80ad8dcde022d1b53b26ebfd770ab5795e536ca3169fe81ea00cb6fea",
+    "dependency-audit.json": "65e6723ff68e2bdde0a695a901619d5771c13f86785482755d0f85e1660ed66c",
+    "harness-record.json": "2dabae89d5e6dbaa1d87749a168bb964e837e740483ab57d0d273b72fd9fb9a7",
+    "harness.txt": "efff1209ad5fe24c751dd092fb2b1366bc6cf83b5e77eb6eff852886c81ccef5",
+    "lint-record.json": "502fa22d5e87f422158c8ceb2d906b6d920a066b698fcf53b8826ee27551bbde",
+    "lint.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sql-record.json": "33273263a58275185191e30267b9df3c2b98bd59589ab2bafd018f16a071a68a",
+    "sql.txt": "44018900486d3fe600e0927dd265df1662cd6b50134c84668c6a4b5175f6e9e6",
+    "demo-sql.txt": "01fb4028616ad762cf0fd99b3637939fcdcf50bce55347d42756605515db7c81",
+    "demo-sql-record.json": "0817cd747fbd9e11e2599c48b82cf893d0d15f77bb7891fcaa80c4c1a99c6710"
+  },
+  "demo": {
+    "command": "node --test --test-name-pattern=SQL-D01 database/complete-quest.test.js",
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "exitCode": 0
+  }
+}

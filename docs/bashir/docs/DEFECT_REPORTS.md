@@ -3,7 +3,11 @@
 **Author:** Bashir Abdulkadir  
 **Partner:** Kyle Kitching  
 **Course:** AD361 — Application Testing  
-**Original retest record:** November 27, 2026. **Status reconciliation:** December 8, 2026.
+**Original retest record:** November 27, 2026. **Latest status reconciliation:** December 9, 2026.
+
+## Current review update
+
+The original November retest below is historical. Bashir's [personal rerun record](PERSONAL_RERUN.md), now merged in PR #12, reports repeated automated passes and BB-16 classification confirmation. The [December 9 independent audit](../../reviews/2026-12-09-final-audit.md) reproduces the automated counts. CQ-D002's false-row display is confirmed with synthetic browser data; live completion/reuse remains pending. CQ-D001's local rollback confirmation is unchanged; live integration remains pending.
 
 ## My testing and evidence
 
@@ -196,7 +200,7 @@ integration verification pending.
 | Defect | Original finding | My local automated retest | Browser/live verification | Status |
 | --- | --- | --- | --- | --- |
 | CQ-D001 | XP persisted after failed completion insertion. | Related component and SQL checks passed. | Pending. | Locally corrected and retested; not closed. |
-| CQ-D002 | Incomplete record was classified as completed. | Related component and false/null SQL checks passed. | Pending. | Locally corrected and retested; not closed. |
+| CQ-D002 | Incomplete record was classified as completed. | Related component and false/null SQL checks passed. | Synthetic BB-16 display confirmed; live save/reuse pending. | Locally corrected and retested; not closed. |
 
 ## Environment limitations
 
