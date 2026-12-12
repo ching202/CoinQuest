@@ -1,0 +1,10 @@
+00:00  Bashir - test plan, black-box testing and defect reports
+10:37  Kyle - introduction
+11:02  Static testing
+11:46  XP and completion transaction fix
+12:32  Incomplete quest classification
+13:08  White-box testing
+13:59  Code coverage
+14:41  AI assistance and review
+15:21  Running application and rollback demonstration
+18:14  Final quality assessment
