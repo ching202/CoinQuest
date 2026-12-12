@@ -1,6 +1,10 @@
 # Final presentation, recording and submission checklist
 
-Prepared December 9, 2026. This is a completion checklist, not finished slides, a recording, or student participation evidence.
+Prepared December 9, 2026; final-artifact update December 11. The planning guidance below is retained as historical context. The [final presentation index](presentation/README.md) now links the approved combined recording, slides and chapters.
+
+Both partners supplied recorded speaking sections and selected the existing combined video as their final version. Bashir presents planning, black-box results and defect evidence. Kyle narrates static/white-box testing, AI decisions and the recorded local rollback demonstration. Codex operated the recorded demonstration and assembled the supplied recordings; this is not attributed to independent student command execution. Publishing these artifacts does not itself prove every presentation criterion was met or constitute Canvas submission.
+
+Kyle confirmed on December 11 that no replacement Q&A questions had been assigned. Add the questions and answers if the instructor supplies them later.
 
 ## Approved format and deadline
 
@@ -27,7 +31,7 @@ The assignment supplied to this workspace lists **December 16, 2026 at 11:59pm**
 4. Kyle explains why that test establishes local rollback: it forces failure after XP was updated and checks that stored XP returns to 90 and no completion remains. Point to the test assertions; do not present a generic rejected mock RPC as proof of database rollback.
 5. Together, through the combined recording, explain the final assessment and unresolved limits. Both partners must have visible speaking/demo participation, not just a name on a title slide.
 
-## Completion gates
+## Original completion gates (historical planning checklist)
 
 - [ ] Both partners review the final assessment and can explain their sections in their own words.
 - [ ] Slides cover every topic above and identify both partners and the public repository.
@@ -37,7 +41,7 @@ The assignment supplied to this workspace lists **December 16, 2026 at 11:59pm**
 - [ ] Any required replacement Q&A and instructor conditions are included.
 - [ ] README links all final artifacts; final course submission is completed before the applicable deadline.
 
-Do not mark these complete based on preparation by Codex. The students' actual review, recordings and submission are still required.
+These original checkboxes are not a current publication status report. See the final-artifact update above and [project status](PROJECT_STATUS.md) for the delivered files. Student Canvas submission and any later instructor questions remain outside artifact preparation.
 
 ## Real local database demonstration option
 
